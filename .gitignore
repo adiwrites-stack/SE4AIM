@@ -1,0 +1,10 @@
+# The mod's executable is published on the Releases page, not in the repository.
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# What the mod writes beside itself when run from here.
+log/
+config/
+*.log

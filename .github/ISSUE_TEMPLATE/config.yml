@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Missions
+    url: https://github.com/adiwrites-stack/se4-missions
+    about: Problems with a mission's files, or ideas for new missions.
+  - name: Quality of Life pack
+    url: https://github.com/adiwrites-stack/se4-qol
+    about: Graphics and automatic mission downloads are a separate mod.
