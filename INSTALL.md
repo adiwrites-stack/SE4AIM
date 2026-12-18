@@ -84,6 +84,8 @@ The mod writes its logs to `bin\log\`:
 
 Each start replaces the first two, so copy the `log` folder somewhere safe straight after a session that went wrong.
 
+[TESTING.md](TESTING.md#sharing-logs) shows how to zip the logs and attach them.
+
 To report a bug, open an issue on this repository with the following:
 
 - what happened;

@@ -8,7 +8,7 @@ The invader is hidden from the Allied players' markers, ignored by the German so
 The Allied players have to finish the mission while watching their backs.
 
 > **Status: 0.5.2 is in testing.** No download is published yet. Many of the features below are built but have not yet been played in a full session.
-> Expect bugs, and keep the logs (see [INSTALL.md](INSTALL.md#logs-and-bug-reports)).
+> Expect bugs. If you are one of the first players, [TESTING.md](TESTING.md) lists what to check and how to send logs.
 
 This is a private co-op mod for playing with friends. Every player in the session must run it.
 It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
@@ -109,7 +109,8 @@ The short version:
 2. Add it to Steam as a non-Steam game.
 3. Start the game from that entry.
 
-[INSTALL.md](INSTALL.md) has every step, including the non-Steam game setup, adding missions, removing the mod and reporting bugs.
+[INSTALL.md](INSTALL.md) has every step, including the non-Steam game setup, adding missions and removing the mod.
+[TESTING.md](TESTING.md) has the testing checklist and how to share logs.
 
 ## How it works
 

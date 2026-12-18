@@ -19,6 +19,7 @@ labels: bug
 **Steps to reproduce, if you know them**
 
 **Logs**
-Attach the `log` folder from the game's `bin` folder, from every player if you can.
+Zip and attach the `log` folder from the game's `bin` folder, from every player if you can.
 Copy it straight after the session: the next start replaces `SE4AIM.log` and `three_core.log`.
 The logs can contain Steam player names, so check them before you post them.
+TESTING.md, "Sharing logs", has the steps.
