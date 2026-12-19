@@ -7,8 +7,9 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **Status: 0.5.4 is in testing.** No download is published yet. Many of the features below are built but have not yet been played in a full session.
-> Expect bugs. If you are one of the first players, [TESTING.md](TESTING.md) lists what to check and how to send logs.
+> **Version 0.6 is the first public release.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
+> It has been played on three machines, but not every feature has been tested in every mission, so expect some bugs.
+> [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the ones we know about, and [TESTING.md](TESTING.md) shows what to check and how to send logs.
 
 This is a private co-op mod for playing with friends. Every player in the session must run it.
 It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
@@ -27,6 +28,7 @@ It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
 - **BROWSE GAMES searches worldwide** instead of only nearby regions.
 - **Private Lobby is off by default**, so friends can find the lobby.
 - **Everyone needs the mod.** A joiner without it is told so in the lobby chat, then removed.
+- **A partner who joins late** starts beside the host, not beside the invader.
 - **A short cooloff between invasions.** When an invasion ends, the host's lobby is closed to new joiners for 30 seconds.
 
 ### Lobby options (SET MISSION PARAMETERS)
@@ -54,7 +56,7 @@ A new row in the lobby. The host's choices are sent to everyone who joins.
   - The invader's list has only "Superior orders" and "Kill the Sniper".
   - The Allied players keep the mission's objectives and get "Kill the Invader".
 - **Bleeding out and endings:**
-  - A downed Allied player has longer to be revived (80 seconds by default).
+  - With two Allied players, a downed one has 60 seconds to be revived. A countdown shows on every player's screen.
   - The other players are told when the enemy sniper is bleeding out.
   - Any player bleeding out ends the invasion, and a victory card names who won.
   - The invader dying without bleeding out, for example in a fall, counts as an Allied win and doesn't fail the mission.
@@ -68,7 +70,7 @@ A new row in the lobby. The host's choices are sent to everyone who joins.
 A player who stays in one small area for too long gets found out.
 
 1. **Heartbeat warnings** come first.
-2. **An 80 m search ring** appears on the other side's map, about a minute before the camper is revealed.
+2. **An 80 m search ring** appears on the other side's map, about a minute before the camper is revealed. It belongs to their "Kill the Sniper" or "Kill the Invader" objective.
 3. **The camper is revealed** on the other side's map: the host after 7½ minutes, the invader after 11½.
 4. **The paranoia sounds** follow: whistles, distant gunfire and heartbeats.
 5. **An invader who camps for 20 minutes** stops being hidden from the soldiers.
@@ -86,7 +88,7 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
   - It is played on the Compound map and is listed with the DLC missions.
   - The story: Harry Hawker has been captured. A partisan spy sent to free him has gone missing. You find out what happened, then cover Harry's escape.
   - The spoken lines are cut at run time from the player's own copy of the game, so the mission files hold no game audio.
-- Missions can be installed by hand (see [INSTALL.md](INSTALL.md#adding-missions)).
+- ON THE DOUBLE comes with the download. Other missions can be installed by hand (see [INSTALL.md](INSTALL.md#adding-missions)).
 - The separate [Quality of Life pack](https://github.com/adiwrites-stack/se4-qol) can download them for you from [se4-missions](https://github.com/adiwrites-stack/se4-missions).
 
 ### Housekeeping
@@ -110,13 +112,14 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
 
 The short version:
 
-1. Put `SE4AIM.exe` in the game's `bin` folder, next to `SniperElite4_DX11.exe`.
+1. [Download the latest release](https://github.com/adiwrites-stack/SE4AIM/releases/latest), and copy `SE4AIM.exe` and the `missions` folder into the game's `bin` folder, next to `SniperElite4_DX11.exe`.
 2. Add it to Steam as a non-Steam game.
 3. Start the game from that entry.
 
 [INSTALL.md](INSTALL.md) has every step, including the non-Steam game setup, adding missions and removing the mod.
 [TESTING.md](TESTING.md) has the testing checklist and how to share logs.
 [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the problems we already know about.
+[CHANGELOG.md](CHANGELOG.md) says what each version contains.
 
 ## How it works
 

@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current test version, 0.5.4.
+These are the problems we already know about in the current version, 0.6.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -21,17 +21,20 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 
 - **Allagra Fortress:** the ending has no special handling for an invader yet.
 - **ON THE DOUBLE** is designed for one Allied player, with or without an invader. It has not been tested with an Allied partner.
+  Its mission files were rebuilt for 0.6 and the new version has not been played through yet.
 - **An invader's death in a scripted event may still fail the mission** for the Allied players. Falls are handled; explosions that belong to the mission's story have not been tested.
 
 ## Joining
 
 - **Different SE4AIM versions are not refused.** The host removes a joiner who doesn't have the mod, but doesn't compare version numbers. Check that everyone has the same version.
+- **The invader can stay in the lobby's player list for about 15 seconds** after an invasion ends.
 
 ## Fixed, but not yet confirmed in play
 
 Please tell us if you still see any of these:
 
-- The 80 m camping ring doesn't appear.
+- The camping ring isn't linked to "Kill the Sniper" or "Kill the Invader" on the map.
+- The bleedout countdown jumps or runs at the wrong speed.
 - The invader appears next to the host for a moment before moving to their starting place.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
@@ -41,5 +44,4 @@ Please tell us if you still see any of these:
 These are missing features, not faults:
 
 - A message on screen when an invader joins.
-- A countdown on screen while an Allied player is bleeding out.
 - A German loadout for the invader. For now the invader uses their own loadout.

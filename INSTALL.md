@@ -15,11 +15,14 @@ You should see `SniperElite4_DX11.exe` in it.
 
 ## 2. Copy the mod in
 
-1. Download the SE4AIM release zip from this repository's **Releases** page.
+1. Download the zip from the [latest release](https://github.com/adiwrites-stack/SE4AIM/releases/latest) and unzip it.
 2. Copy `SE4AIM.exe` into the `bin` folder, next to `SniperElite4_DX11.exe`.
    The mod only works from there: if it can't find the game next to it, it says so and stops.
-3. Optional: copy the release's `missions` folder into `bin` as well, so `bin\missions\on_the_double\` exists.
-   See [Adding missions](#adding-missions).
+3. Copy the zip's `missions` folder into `bin` as well, so `bin\missions\on_the_double\` exists.
+   Without it, the mod works but ON THE DOUBLE is left out. See [Adding missions](#adding-missions).
+
+**Updating from an earlier version?** Close the game and SE4AIM, then replace both `SE4AIM.exe` and `bin\missions\on_the_double\`.
+0.6 needs version 2 of ON THE DOUBLE and leaves out version 1. Your settings in `config\` are kept.
 
 Windows may warn that the program is from an unknown publisher, because it isn't signed.
 Choose **More info** → **Run anyway** if you trust the download.
@@ -66,6 +69,7 @@ Missions live in `bin\missions\<id>\`. Each one is a folder of small `.json` fil
 
 - **By hand:** copy the mission's folder into `bin\missions\`, so that, for example, `bin\missions\on_the_double\mission.json` exists.
 - **Automatically:** the separate [Quality of Life pack](https://github.com/adiwrites-stack/se4-qol) downloads missions from [se4-missions](https://github.com/adiwrites-stack/se4-missions) into the same folder.
+  It leaves a mission alone if you already have the same or a newer version.
 
 SE4AIM checks every mission when it starts and writes in `log\SE4AIM.log` whether each one was listed or why it was left out.
 Every player needs the same missions.

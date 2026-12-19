@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you!
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -41,6 +41,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 
 - [ ] The invader arrives far from both Allied players, roughly 200 m or more.
 - [ ] The invader does **not** arrive inside a wall, under the ground or at the edge of the map. If they do, note the mission and roughly where.
+- [ ] A partner who joins after the invader is already in the mission starts beside the host.
 - [ ] If the partner is still loading, the invader still arrives far from them.
 
 ### Hiding and the soldiers
@@ -71,7 +72,8 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] The invader's objective list only has "Superior orders" and "Kill the Sniper".
 - [ ] The Allied players keep the mission's objectives and also have "Kill the Invader".
 - [ ] **Bleeding out:**
-  - [ ] A downed Allied player has about 80 seconds to be revived.
+  - [ ] With two Allied players, a downed one has about 60 seconds to be revived.
+  - [ ] A countdown shows on all three screens, runs down evenly, and goes away when the player is revived.
   - [ ] The other players are told when the enemy sniper is bleeding out.
 - [ ] When a player bleeds out, the invasion ends, and the victory card names the right winner.
 - [ ] After the invasion ends, the invader leaves and the Allied players can carry on with the mission.
@@ -96,7 +98,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 Stay in one small area on purpose and time it.
 
 - [ ] Heartbeat warnings start: after about 6 minutes for the host, 10 for the invader.
-- [ ] An 80 m search ring appears on the other side's map about a minute before the reveal. The camper doesn't see it.
+- [ ] An 80 m search ring appears on the other side's map about a minute before the reveal, under their "Kill the Sniper" or "Kill the Invader" objective. The camper doesn't see it.
 - [ ] The camper is revealed on the other side's map: the host after about 7½ minutes, the invader after about 11½.
 - [ ] Paranoia sounds play: whistles, distant gunfire and heartbeats.
 - [ ] Moving well away clears the camp, and the ring and the reveal go away.
