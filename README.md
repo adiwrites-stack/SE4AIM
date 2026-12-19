@@ -7,7 +7,7 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **The current version is 0.6.1.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
+> **The current version is 0.6.2.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
 > It has been played on three machines, but not every feature has been tested in every mission, so expect some bugs.
 > [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the ones we know about, and [TESTING.md](TESTING.md) shows what to check and how to send logs.
 
@@ -60,6 +60,7 @@ A new row in the lobby. The host's choices are sent to everyone who joins.
   - The other players are told when the enemy sniper is bleeding out.
   - Any player bleeding out ends the invasion, and a victory card names who won.
   - The invader dying without bleeding out, for example in a fall, counts as an Allied win and doesn't fail the mission.
+  - When the mission itself ends, the invader leaves the lobby by themselves a few seconds after the results screen appears.
   - A short closing shot of the player who is bleeding out plays for the losing side, and for the invader on a win.
 - **Kill cams:**
   - Shooting another player can play a kill cam.

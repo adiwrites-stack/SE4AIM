@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.1.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.2.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -91,6 +91,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
   - [ ] **Afterwards:** the invader can join an invasion again without restarting the game.
 
   If the invader gets stuck on a black screen, note the time and which ending it was. Send the logs from the invader **and** the host.
+- [ ] **The mission ends while the invader is still in it.** The invader leaves the lobby about 6 seconds after the results screen appears, and the Allied players can go on to the next mission without them.
 - [ ] For 30 seconds after an invasion ends, nobody new can join the host's lobby. After that they can.
 - [ ] A soldier kill cam plays only on the screen of the player who fired. The others keep control.
 

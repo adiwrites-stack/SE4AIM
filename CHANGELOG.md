@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2 (20 December 2026)
+
+- **Fixed: the invader stayed in the lobby after the mission was over.** When the results screen appears, the invader now leaves by themselves about 6 seconds later, whether they are alive or dead. Before, they could follow the host into the next mission's lobby.
+
+ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.1 (20 December 2026)
 
 - **Fixed: the invader could start close to the host.** If the game placed the invader a little way from the host, the mod left them there. Now every arriving invader is moved to a place at least 200 m from both Allied players and next to a German soldier. If no soldier is far enough away after 20 seconds, the mod uses the one farthest from both.

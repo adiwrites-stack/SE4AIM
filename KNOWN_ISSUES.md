@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.1.
+These are the problems we already know about in the current version, 0.6.2.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -22,7 +22,7 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 - **Allagra Fortress:** the ending has no special handling for an invader yet.
 - **ON THE DOUBLE** is designed for one Allied player, with or without an invader. It has not been tested with an Allied partner.
   Its mission files were rebuilt for 0.6 and the new version has not been played through yet.
-- **An invader's death in a scripted event may still fail the mission** for the Allied players. Falls are handled; explosions that belong to the mission's story have not been tested.
+- **An invader's death in a scripted event may still fail the mission** for the Allied players. Falls are handled, and so was the explosion that ends Viaduct. Other missions' explosions have not been tested.
 
 ## Joining
 
@@ -35,6 +35,7 @@ Please tell us if you still see any of these:
 
 - The camping ring isn't linked to "Kill the Sniper" or "Kill the Invader" on the map.
 - The bleedout countdown jumps or runs at the wrong speed.
+- The invader stays in the lobby after the mission is over. Changed in 0.6.2.
 - The invader starts near an Allied player, or appears next to the host for a moment before moving to their starting place. Changed again in 0.6.1.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
