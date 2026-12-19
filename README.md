@@ -111,6 +111,7 @@ The short version:
 
 [INSTALL.md](INSTALL.md) has every step, including the non-Steam game setup, adding missions and removing the mod.
 [TESTING.md](TESTING.md) has the testing checklist and how to share logs.
+[KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the problems we already know about.
 
 ## How it works
 

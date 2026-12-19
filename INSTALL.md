@@ -86,6 +86,8 @@ Each start replaces the first two, so copy the `log` folder somewhere safe strai
 
 [TESTING.md](TESTING.md#sharing-logs) shows how to zip the logs and attach them.
 
+Check [KNOWN_ISSUES.md](KNOWN_ISSUES.md) first, in case the problem is already listed.
+
 To report a bug, open an issue on this repository with the following:
 
 - what happened;
