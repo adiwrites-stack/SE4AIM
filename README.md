@@ -7,7 +7,7 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **Status: 0.5.2 is in testing.** No download is published yet. Many of the features below are built but have not yet been played in a full session.
+> **Status: 0.5.4 is in testing.** No download is published yet. Many of the features below are built but have not yet been played in a full session.
 > Expect bugs. If you are one of the first players, [TESTING.md](TESTING.md) lists what to check and how to send logs.
 
 This is a private co-op mod for playing with friends. Every player in the session must run it.
@@ -26,6 +26,7 @@ It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
 - **BROWSE INVASIONS** is a new button that lists only sessions with a seat for an invader.
 - **BROWSE GAMES searches worldwide** instead of only nearby regions.
 - **Private Lobby is off by default**, so friends can find the lobby.
+- **Everyone needs the mod.** A joiner without it is told so in the lobby chat, then removed.
 - **A short cooloff between invasions.** When an invasion ends, the host's lobby is closed to new joiners for 30 seconds.
 
 ### Lobby options (SET MISSION PARAMETERS)
@@ -35,7 +36,7 @@ A new row in the lobby. The host's choices are sent to everyone who joins.
 - **INVADERS ON/OFF.** With OFF, the AXIS tab is locked and the lobby does not appear in BROWSE INVASIONS.
 - **TIME OF DAY**, including night, where soldiers see less far.
 - **PvP scope glint:** whether a sniper scope glints when it is aimed at another player.
-- **PvP tagging:** whether players can tag each other with binoculars.
+- **PvP tagging:** whether players can tag each other with binoculars. A tag on a player lasts 10 seconds.
 
 ### The hunt
 
@@ -56,7 +57,11 @@ A new row in the lobby. The host's choices are sent to everyone who joins.
   - A downed Allied player has longer to be revived (80 seconds by default).
   - The other players are told when the enemy sniper is bleeding out.
   - Any player bleeding out ends the invasion, and a victory card names who won.
-- **Kill cams on a soldier kill play only on the shooter's screen**, so the other players keep control.
+  - The invader dying without bleeding out, for example in a fall, counts as an Allied win and doesn't fail the mission.
+  - A short closing shot of the player who is bleeding out plays for the losing side, and for the invader on a win.
+- **Kill cams:**
+  - Shooting another player can play a kill cam.
+  - A soldier kill cam plays only on the shooter's screen, so the other players keep control.
 
 ### Camping
 
@@ -99,7 +104,7 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
 - **Windows 10 or 11.** The .NET Framework 4 the mod needs is part of Windows.
 - **Every player in the session needs the same SE4AIM version.**
 
-Linux through Proton (Steam Deck, Bazzite) worked with earlier versions and has not been tested with 0.5.2.
+Linux through Proton (Steam Deck, Bazzite) has run 0.5.3 and has not been confirmed with 0.5.4.
 
 ## Install
 

@@ -75,6 +75,19 @@ Tick off what you tried and note what you saw. For each item, also note which pl
   - [ ] The other players are told when the enemy sniper is bleeding out.
 - [ ] When a player bleeds out, the invasion ends, and the victory card names the right winner.
 - [ ] After the invasion ends, the invader leaves and the Allied players can carry on with the mission.
+- [ ] **The invader leaves cleanly.** Try each of these endings, and both when a kill cam plays and when it doesn't:
+  - The invader downs a lone host.
+  - The invader is downed by an Allied player.
+  - With a partner in the game, an Allied player bleeds out without being revived.
+  - With a partner in the game, both Allied players are down at once.
+
+  For each ending, check:
+  - [ ] **On the invader's screen:** any kill cam finishes first, then the OBJECTIVE COMPLETE or OBJECTIVE FAILED card shows. The screen then fades and the invader is back at the menu within about 20 seconds. They are never left on a black screen.
+  - [ ] **On the invader's screen:** the mission's failed screen doesn't appear before the invader leaves.
+  - [ ] **On the Allied screens:** the invader disappears from the lobby's player list, not only from the mission.
+  - [ ] **Afterwards:** the invader can join an invasion again without restarting the game.
+
+  If the invader gets stuck on a black screen, note the time and which ending it was. Send the logs from the invader **and** the host.
 - [ ] For 30 seconds after an invasion ends, nobody new can join the host's lobby. After that they can.
 - [ ] A soldier kill cam plays only on the screen of the player who fired. The others keep control.
 
