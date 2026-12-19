@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.1.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -39,7 +39,8 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 
 ### The invader's arrival
 
-- [ ] The invader arrives far from both Allied players, roughly 200 m or more.
+- [ ] The invader arrives 200 m or more from both Allied players, next to a German soldier.
+- [ ] The invader's screen stays black until they are at that place, and the Allied players don't see them appear nearby first.
 - [ ] The invader does **not** arrive inside a wall, under the ground or at the edge of the map. If they do, note the mission and roughly where.
 - [ ] A partner who joins after the invader is already in the mission starts beside the host.
 - [ ] If the partner is still loading, the invader still arrives far from them.

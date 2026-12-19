@@ -7,7 +7,7 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **Version 0.6 is the first public release.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
+> **The current version is 0.6.1.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
 > It has been played on three machines, but not every feature has been tested in every mission, so expect some bugs.
 > [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the ones we know about, and [TESTING.md](TESTING.md) shows what to check and how to send logs.
 
@@ -42,7 +42,7 @@ A new row in the lobby. The host's choices are sent to everyone who joins.
 
 ### The hunt
 
-- **The invader arrives well away from the Allied players**, at least about 200 m from both.
+- **The invader arrives well away from the Allied players**, at least 200 m from both and next to a German soldier. Their screen stays black until they are there.
 - **The German soldiers ignore the invader.** They don't see or hear the invader and don't treat the invader as a threat.
 - **Hidden markers.** On the Allied players' screens the invader's map icon, minimap icon and chevron are hidden. The two Allied players still see each other.
 - **Player against player:**

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.1 (20 December 2026)
+
+- **Fixed: the invader could start close to the host.** If the game placed the invader a little way from the host, the mod left them there. Now every arriving invader is moved to a place at least 200 m from both Allied players and next to a German soldier. If no soldier is far enough away after 20 seconds, the mod uses the one farthest from both.
+- **The invader's screen stays black** until they are at their starting place.
+
+ON THE DOUBLE is unchanged: the download has version 2, as in 0.6. Every player needs to update.
+
 ## 0.6 (20 December 2026)
 
 The first public release.

@@ -22,7 +22,7 @@ You should see `SniperElite4_DX11.exe` in it.
    Without it, the mod works but ON THE DOUBLE is left out. See [Adding missions](#adding-missions).
 
 **Updating from an earlier version?** Close the game and SE4AIM, then replace both `SE4AIM.exe` and `bin\missions\on_the_double\`.
-0.6 needs version 2 of ON THE DOUBLE and leaves out version 1. Your settings in `config\` are kept.
+0.6 and later need version 2 of ON THE DOUBLE and leave out version 1. Your settings in `config\` are kept.
 
 Windows may warn that the program is from an unknown publisher, because it isn't signed.
 Choose **More info** → **Run anyway** if you trust the download.

@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.
+These are the problems we already know about in the current version, 0.6.1.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -35,7 +35,7 @@ Please tell us if you still see any of these:
 
 - The camping ring isn't linked to "Kill the Sniper" or "Kill the Invader" on the map.
 - The bleedout countdown jumps or runs at the wrong speed.
-- The invader appears next to the host for a moment before moving to their starting place.
+- The invader starts near an Allied player, or appears next to the host for a moment before moving to their starting place. Changed again in 0.6.1.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
 
