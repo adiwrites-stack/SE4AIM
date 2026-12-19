@@ -37,7 +37,6 @@ Please tell us if you still see any of these:
 - The invader starts the mission as Harry Hawker instead of their chosen character.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
-- On Linux (Proton or Wine), the game doesn't appear after SE4AIM starts it.
 
 ## Not in the mod yet
 
