@@ -32,7 +32,6 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 Please tell us if you still see any of these:
 
 - The 80 m camping ring doesn't appear.
-- A camping Allied player isn't revealed on the invader's screen.
 - The invader appears next to the host for a moment before moving to their starting place.
 - The invader starts the mission as Harry Hawker instead of their chosen character.
 - A controller can't select the options in SET MISSION PARAMETERS.
