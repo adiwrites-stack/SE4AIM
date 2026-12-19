@@ -104,7 +104,7 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
 - **Windows 10 or 11.** The .NET Framework 4 the mod needs is part of Windows.
 - **Every player in the session needs the same SE4AIM version.**
 
-Linux through Proton or Wine: 0.5.3 has run on a Bazzite PC. 0.5.4 has not been confirmed there, and the Steam Deck has not been tested.
+**Linux:** tested on Bazzite with Steam, on an ROG Ally and a mini PC. SteamOS (Steam Deck) has not been tested, but is very similar.
 
 ## Install
 
