@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.2.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.3.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -75,6 +75,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] **Bleeding out:**
   - [ ] With two Allied players, a downed one has about 60 seconds to be revived.
   - [ ] A countdown shows on all three screens, runs down evenly, and goes away when the player is revived.
+  - [ ] The countdown is still right on the invader's screen after a kill cam of the shot that downed the player: it carries on from about 50 and agrees with the other screens.
   - [ ] The other players are told when the enemy sniper is bleeding out.
 - [ ] When a player bleeds out, the invasion ends, and the victory card names the right winner.
 - [ ] After the invasion ends, the invader leaves and the Allied players can carry on with the mission.
@@ -101,6 +102,7 @@ Stay in one small area on purpose and time it.
 
 - [ ] Heartbeat warnings start: after about 6 minutes for the host, 10 for the invader.
 - [ ] An 80 m search ring appears on the other side's map about a minute before the reveal, under their "Kill the Sniper" or "Kill the Invader" objective. The camper doesn't see it.
+  - [ ] The ring itself is drawn on the full map and the minimap, with its question mark, and not only the objective's name.
 - [ ] The camper is revealed on the other side's map: the host after about 7½ minutes, the invader after about 11½.
 - [ ] Paranoia sounds play: whistles, distant gunfire and heartbeats.
 - [ ] Moving well away clears the camp, and the ring and the reveal go away.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.3 (20 December 2026)
+
+- **Fixed: the partner bleedout countdown was wrong after a kill cam.** The slow-motion kill cam held up the timer on the invader's machine, so the countdown there jumped to a high number, ran too fast and finished late. It now runs on real time on every machine.
+- **Fixed: the camping ring wasn't drawn on the map.** The "Kill the Sniper" or "Kill the Invader" objective showed the right place, but its 80 m search ring was missing.
+
+If you changed `allied_bleedout_seconds` in `config\three_core.ini`, it must be the same on every player's machine.
+
+ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.2 (20 December 2026)
 
 - **Fixed: the invader stayed in the lobby after the mission was over.** When the results screen appears, the invader now leaves by themselves about 6 seconds later, whether they are alive or dead. Before, they could follow the host into the next mission's lobby.
