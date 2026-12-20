@@ -61,6 +61,7 @@ Steam may show the entry without artwork. You can set your own in the entry's pr
 
 `bin\config\three_core.ini` holds the mod's settings. The mod creates it on first start, and the file explains each line.
 If you change it, make the same change on every player's machine.
+The one exception is `refresh_hz`, the refresh rate the game starts with, which belongs to each machine. Leave it at `0` to use your main monitor's rate, or set a number such as `144` if the game is on another monitor.
 The mod keeps some other small files in `config\`, for example the last character you chose.
 
 ## Adding missions
@@ -105,6 +106,7 @@ The logs can contain Steam player names, so check them before you post them publ
 
 1. Close the game and the SE4AIM window.
 2. Delete `SE4AIM.exe` and the `config`, `log` and `missions` folders from `bin`.
+   The `aim_saves` folder holds your ON THE DOUBLE saves. Delete it too if you don't want them.
 3. Remove the non-Steam entry from your Steam library.
 
 The mod never changes the game's own files, so nothing else needs undoing.

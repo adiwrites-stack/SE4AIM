@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.4.
+These are the problems we already know about in the current version, 0.6.5.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -36,6 +36,7 @@ Please tell us if you still see any of these:
 - The camping ring isn't drawn on the map, although "Kill the Sniper" or "Kill the Invader" is shown there. Changed in 0.6.3.
 - The bleedout countdown jumps or runs at the wrong speed, mostly on the invader's screen after a kill cam. Changed in 0.6.3.
 - The invader starts near an Allied player, or appears next to the host for a moment before moving to their starting place. Changed again in 0.6.1.
+- The game runs at 60 Hz on a faster screen. Changed in 0.6.5, when SE4AIM starts the game. A game started before SE4AIM keeps its rate.
 - Starting ON THE DOUBLE from a saved game hasn't been tried since 0.6.4.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.

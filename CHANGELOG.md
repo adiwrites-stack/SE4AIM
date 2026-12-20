@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.5 (21 December 2026)
+
+- **Fixed: the game ran at 60 Hz on faster screens.** When SE4AIM starts the game, it now passes on your main monitor's refresh rate. A new setting, `refresh_hz` in `config\three_core.ini`, can set a fixed rate or turn this off. It belongs to each machine and doesn't need to match.
+- **Fixed: Continue Campaign went to ON THE DOUBLE in the normal game.** SE4AIM now keeps Continue Campaign on your last normal mission. Saves made in ON THE DOUBLE are moved to a new `aim_saves\` folder when the game closes, and put back the next time SE4AIM starts the game. SE4AIM never edits your profile.
+
+The Continue Campaign fix has been seen working in play. The refresh rate change hasn't been confirmed yet. ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.4 (21 December 2026)
 
 - **Fixed: missions had no objectives.** In 0.6 to 0.6.3, with ON THE DOUBLE installed, other missions lost their objectives: the map's objective list and its TAB SHOW OBJECTIVES prompt were missing. ON THE DOUBLE's changes to a level now apply only on its own map, Compound.
