@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.4 (21 December 2026)
+
+- **Fixed: missions had no objectives.** In 0.6 to 0.6.3, with ON THE DOUBLE installed, other missions lost their objectives: the map's objective list and its TAB SHOW OBJECTIVES prompt were missing. ON THE DOUBLE's changes to a level now apply only on its own map, Compound.
+
+This was seen fixed in play, with the host alone, on Viaduct and in ON THE DOUBLE. Every player needs to update.
+
+ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.3 (20 December 2026)
 
 - **Fixed: the partner bleedout countdown was wrong after a kill cam.** The slow-motion kill cam held up the timer on the invader's machine, so the countdown there jumped to a high number, ran too fast and finished late. It now runs on real time on every machine.

@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.3.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.4.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -72,6 +72,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] An Allied player picks up a **duty roster** or a **sniper report**, and the invader then shows on the Allied map for about 30 seconds.
 - [ ] The invader's objective list only has "Superior orders" and "Kill the Sniper".
 - [ ] The Allied players keep the mission's objectives and also have "Kill the Invader".
+- [ ] In every mission, the map's objective list (**M**, then **Tab**) shows the mission's objectives, with ON THE DOUBLE installed.
 - [ ] **Bleeding out:**
   - [ ] With two Allied players, a downed one has about 60 seconds to be revived.
   - [ ] A countdown shows on all three screens, runs down evenly, and goes away when the player is revived.
