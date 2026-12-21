@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.6.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.7.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -34,6 +34,8 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] **INVADERS OFF:** the AXIS tab is locked, and the lobby doesn't appear in BROWSE INVASIONS.
 - [ ] **INVADERS ON:** the invader can join again.
 - [ ] **TIME OF DAY:** the mission starts at the chosen time on every player's screen. At night, soldiers notice you from less far away.
+  - [ ] The nights of Missions 1, 3, 6, 10 and 13 are dark, but you can still see where you are going.
+  - [ ] The days of Missions 4, 8 and 12 look natural. In Mission 4 the far mountains fade into the sky.
 - [ ] **PvP scope glint** on and off: does a scope aimed at you glint?
 - [ ] **PvP tagging** on and off: can you tag another player with binoculars?
 

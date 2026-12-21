@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.7 (21 December 2026)
+
+Adjustments to **TIME OF DAY**, mostly because some nights were too dark:
+
+- **Night:** new light, sky or lamp settings for Missions 1, 3, 6, 10 and 13. Missions 1 and 3 are brighter.
+- **Day:** new sky, light or fog settings for Missions 4, 8 and 12. In Mission 4 the far mountains now fade into the haze instead of standing out against the sky.
+- **The settings file has moved.** `SE4AIM_tod.ini` is now in `config\` with the other settings, and SE4AIM moves yours there by itself. Looks you changed are kept, and looks you never changed get the new values.
+
+Most of the new looks were seen in play while they were being tuned, but this finished version hasn't been played yet. ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.6 (21 December 2026)
 
 - **Fixed: loading an ON THE DOUBLE save could give a black screen.** The likely cause was the Continue Campaign fix in 0.6.5, which could change the mission while a save was loading. It has been removed.

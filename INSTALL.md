@@ -62,6 +62,7 @@ Steam may show the entry without artwork. You can set your own in the entry's pr
 `bin\config\three_core.ini` holds the mod's settings. The mod creates it on first start, and the file explains each line.
 If you change it, make the same change on every player's machine.
 The one exception is `refresh_hz`, the refresh rate the game starts with, which belongs to each machine. Leave it at `0` to use your main monitor's rate, or set a number such as `144` if the game is on another monitor.
+`bin\config\SE4AIM_tod.ini` holds the look of each mission at each TIME OF DAY: its sky, light, fog and lamps. It explains each value too. Before 0.6.7 it was in `bin`; SE4AIM moves it the next time it starts.
 The mod keeps some other small files in `config\`, for example the last character you chose.
 
 ## Adding missions

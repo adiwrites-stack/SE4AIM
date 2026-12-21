@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.6.
+These are the problems we already know about in the current version, 0.6.7.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -23,7 +23,7 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 - **ON THE DOUBLE** is designed for one Allied player, with or without an invader. It has not been tested with an Allied partner.
   Its mission files were rebuilt for 0.6 and the new version has not been played through yet.
 - **ON THE DOUBLE from a save:** Harry's two guards may stand well away from him, or walk off, after a save is loaded.
-- **A crash was reported in 0.6.5,** and its cause isn't known. If the game crashes, copy the `log` folder before you start SE4AIM again, because each start overwrites it.
+- **Crashes were reported in 0.6.5 and 0.6.6,** and their cause isn't known. The one in 0.6.6 was on Bazzite, on the way back to the lobby after many mission changes in one sitting. If the game crashes, copy the `log` folder before you start SE4AIM again, because each start overwrites it.
 - **An invader's death in a scripted event may still fail the mission** for the Allied players. Falls are handled, and so was the explosion that ends Viaduct. Other missions' explosions have not been tested.
 
 ## Joining
@@ -41,6 +41,7 @@ Please tell us if you still see any of these:
 - The game runs at 60 Hz on a faster screen. Changed in 0.6.5, when SE4AIM starts the game. A game started before SE4AIM keeps its rate.
 - Loading an ON THE DOUBLE save gives a black screen. Changed in 0.6.6.
 - Continue Campaign still goes to ON THE DOUBLE or Compound in the normal game, on Bazzite or another Linux system. Changed in 0.6.6 and checked on Windows only.
+- A mission is too dark at night, or its sky or light looks wrong at a chosen TIME OF DAY. Changed in 0.6.7.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
 
