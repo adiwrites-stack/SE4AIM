@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.5.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.6.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -119,8 +119,8 @@ The mission files must be in `bin\missions\on_the_double\` on every player's mac
 - [ ] Major Geier, the Count and Harry's body double are where the objectives say.
 - [ ] The mission can be finished.
 - [ ] Afterwards, the normal Overwatch map Compound still has its usual name.
-- [ ] Afterwards, start the game without SE4AIM: Continue Campaign offers your last normal mission, not ON THE DOUBLE or Compound.
-- [ ] Start the game with SE4AIM again: ON THE DOUBLE can be continued from its save.
+- [ ] Afterwards, close the game with SE4AIM still open, then start the game without SE4AIM: Continue Campaign offers your last normal mission, not ON THE DOUBLE or Compound.
+- [ ] Start the game with SE4AIM again and load an ON THE DOUBLE save: its own objectives are listed, and there is no black screen.
 
 ### General
 

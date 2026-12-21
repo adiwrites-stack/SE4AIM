@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.6 (21 December 2026)
+
+- **Fixed: loading an ON THE DOUBLE save could give a black screen.** The likely cause was the Continue Campaign fix in 0.6.5, which could change the mission while a save was loading. It has been removed.
+- **Fixed: a loaded ON THE DOUBLE save had Compound's objectives.** ON THE DOUBLE's own objectives now load with its saves. It is also ready sooner after the game starts, and the SE4AIM window says when its saves can be loaded.
+- **Fixed: San Celini Island could lose its objectives** in 0.6.4 and 0.6.5 when ON THE DOUBLE was installed.
+- **Changed: how Continue Campaign is kept off ON THE DOUBLE.** Once the game has closed, SE4AIM sets Continue Campaign to the mission of your newest normal save. This is a small edit to your game profile, and the profile from before is kept beside it. SE4AIM must still be open when you close the game.
+- **Your ON THE DOUBLE saves stay in the game's own folder.** Saves that 0.6.5 moved to `aim_saves` are put back the next time SE4AIM starts the game. If the game has since used the same slot for another save, the moved one stays in `aim_saves`.
+
+Loading saves and Continue Campaign were checked in play on one Windows PC. The black screen was never reproduced, so please report it if you still see it. ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.5 (21 December 2026)
 
 - **Fixed: the game ran at 60 Hz on faster screens.** When SE4AIM starts the game, it now passes on your main monitor's refresh rate. A new setting, `refresh_hz` in `config\three_core.ini`, can set a fixed rate or turn this off. It belongs to each machine and doesn't need to match.

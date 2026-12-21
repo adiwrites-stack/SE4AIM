@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.5.
+These are the problems we already know about in the current version, 0.6.6.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -22,6 +22,8 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 - **Allagra Fortress:** the ending has no special handling for an invader yet.
 - **ON THE DOUBLE** is designed for one Allied player, with or without an invader. It has not been tested with an Allied partner.
   Its mission files were rebuilt for 0.6 and the new version has not been played through yet.
+- **ON THE DOUBLE from a save:** Harry's two guards may stand well away from him, or walk off, after a save is loaded.
+- **A crash was reported in 0.6.5,** and its cause isn't known. If the game crashes, copy the `log` folder before you start SE4AIM again, because each start overwrites it.
 - **An invader's death in a scripted event may still fail the mission** for the Allied players. Falls are handled, and so was the explosion that ends Viaduct. Other missions' explosions have not been tested.
 
 ## Joining
@@ -37,7 +39,8 @@ Please tell us if you still see any of these:
 - The bleedout countdown jumps or runs at the wrong speed, mostly on the invader's screen after a kill cam. Changed in 0.6.3.
 - The invader starts near an Allied player, or appears next to the host for a moment before moving to their starting place. Changed again in 0.6.1.
 - The game runs at 60 Hz on a faster screen. Changed in 0.6.5, when SE4AIM starts the game. A game started before SE4AIM keeps its rate.
-- Starting ON THE DOUBLE from a saved game hasn't been tried since 0.6.4.
+- Loading an ON THE DOUBLE save gives a black screen. Changed in 0.6.6.
+- Continue Campaign still goes to ON THE DOUBLE or Compound in the normal game, on Bazzite or another Linux system. Changed in 0.6.6 and checked on Windows only.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
 

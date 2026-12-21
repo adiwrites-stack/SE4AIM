@@ -106,10 +106,10 @@ The logs can contain Steam player names, so check them before you post them publ
 
 1. Close the game and the SE4AIM window.
 2. Delete `SE4AIM.exe` and the `config`, `log` and `missions` folders from `bin`.
-   The `aim_saves` folder holds your ON THE DOUBLE saves. Delete it too if you don't want them.
+   If there is an `aim_saves` folder, it is from 0.6.5 and may still hold ON THE DOUBLE saves. Delete it too if you don't want them.
 3. Remove the non-Steam entry from your Steam library.
 
-The mod never changes the game's own files, so nothing else needs undoing.
+The mod never changes the game's own files, so nothing else needs undoing. Your saves and profile stay where they are.
 If anything looks wrong afterwards, use **Properties** → **Installed Files** → **Verify integrity of game files** on Sniper Elite 4 in Steam.
 
 ## Troubleshooting
