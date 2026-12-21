@@ -128,6 +128,7 @@ The mission files must be in `bin\missions\on_the_double\` on every player's mac
 
 ### General
 
+- [ ] The SE4AIM window shows the version in green. When you have the latest version, there is no yellow line about a newer one.
 - [ ] The game runs as smoothly as without the mod.
 - [ ] On a screen faster than 60 Hz, the game runs at the screen's rate when SE4AIM starts it.
 - [ ] Closing the game also closes the SE4AIM window.

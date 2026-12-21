@@ -4,7 +4,12 @@
 
 - **Changed: how a player without the mod is removed.** A host's game crashed as SE4AIM was removing a player who had joined without the mod. The chat message and the removal now run as part of the game's own work instead of alongside it, which was the likely cause.
 
-What players see is the same: a joiner without the mod is told in the chat, then removed about 15 seconds later. This has not been played yet, so please report it if the host's game still crashes. The host is the one who needs this fix, but everyone should use the same version. ON THE DOUBLE is unchanged (version 2).
+What players see is the same: a joiner without the mod is told in the chat, then removed about 15 seconds later.
+
+Added to the 0.6.9 download on 22 December:
+
+- **The SE4AIM window shows the version in green.**
+- **Update check.** At start SE4AIM asks GitHub which release is the latest. If there is a newer one, a yellow line in the window says so. This is the mod's only internet connection of its own. If GitHub can't be reached, nothing else changes. This has not been played yet, so please report it if the host's game still crashes. The host is the one who needs this fix, but everyone should use the same version. ON THE DOUBLE is unchanged (version 2).
 
 ## 0.6.8 (21 December 2026)
 

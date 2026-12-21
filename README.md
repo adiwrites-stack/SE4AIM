@@ -95,6 +95,7 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
 ### Housekeeping
 
 - **Starts everything for you.** SE4AIM starts Steam if it isn't running, then starts the game.
+- **Tells you about updates.** The window shows the running version in green. If a newer version is on GitHub, a yellow line says so.
 - **Your screen's refresh rate.** When SE4AIM starts the game, it starts it at your main monitor's refresh rate, so a fast screen isn't held at 60 Hz.
 - **Puts the game back when it exits.** It changes the game only in memory while it runs and never edits the game's own files. The one thing it edits is Continue Campaign in your profile, described below.
 - **Keeps added missions out of the normal game.** After you play ON THE DOUBLE, Continue Campaign goes to the mission of your newest normal save. SE4AIM sets this in your game profile once the game has closed, so leave its window open until then. It keeps the profile from before as `slot0.sav.before_continue_fix` and `slot1.sav.before_continue_fix`, in the game's save folder.
@@ -130,7 +131,7 @@ SE4AIM is a small Windows program that waits for Sniper Elite 4 to start, then c
 
 - **Game files:** it does not edit, replace or redistribute any of them.
 - **Its own changes:** they are undone when you close it.
-- **Network:** it makes no internet connections of its own.
+- **Network:** its only internet connection of its own is the update check. At start it asks GitHub which release is the latest.
 
 ## Legal
 

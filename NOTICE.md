@@ -43,7 +43,7 @@ If you are a rights holder and believe something here infringes your rights, ple
 
 ## Your data
 
-- **No internet connection of its own.** SE4AIM sends nothing to the author or to anyone else.
+- **One internet connection of its own: the update check.** At start SE4AIM asks GitHub which SE4AIM release is the latest. That request is all it sends, and it sends nothing to the author. GitHub sees it as any visit to a web page, with your IP address. If GitHub can't be reached, the mod works as normal.
 - **The game's networking:** the lobby and the co-op session are the game's own, through Steam, and work as they normally do.
 - **Logs:** the mod writes log files to the game's `bin\log\` folder on your own PC. They can contain Steam player names. They are only shared if you choose to share them.
 
