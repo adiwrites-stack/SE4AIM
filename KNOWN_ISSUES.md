@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.7.
+These are the problems we already know about in the current version, 0.6.8.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).

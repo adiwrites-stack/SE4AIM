@@ -119,5 +119,6 @@ If anything looks wrong afterwards, use **Properties** â†’ **Installed Files** â
 | --- | --- |
 | The window says "Put SE4AIM.exe in the same folder as SniperElite4_DX11.exe" | Move `SE4AIM.exe` into the game's `bin` folder and fix the non-Steam entry's **Start In**. |
 | The game starts but nothing is changed | Make sure the game is the DirectX 11 version (`SniperElite4_DX11.exe`) and that all players have the same SE4AIM version. |
+| **TIME OF DAY** shows **NOT AVAILABLE** | Time of Day couldn't start on this machine. Close the game and SE4AIM and start again. If it still shows, please send us the `log` folder. |
 | Antivirus blocks or deletes `SE4AIM.exe` | The mod changes another program's memory while it runs, which some antivirus programs flag. Add an exception only if you trust the download. |
 | Something else | Open an issue with the logs, as described above. |

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.8 (21 December 2026)
+
+- **Fixed: TIME OF DAY did nothing on some machines.** Time of Day could fail to get the memory it needs in the game. That player always saw the mission's normal time, and when they hosted, so did everyone else. SE4AIM now sets that memory aside as soon as the game starts.
+- **New: the TIME OF DAY row shows NOT AVAILABLE** if Time of Day couldn't start on your machine, instead of offering choices that do nothing.
+
+The player who reported this has confirmed the fix. ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.7 (21 December 2026)
 
 Adjustments to **TIME OF DAY**, mostly because some nights were too dark:
