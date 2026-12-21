@@ -7,7 +7,7 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **The current version is 0.6.8.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
+> **The current version is 0.6.9.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
 > It has been played on three machines, but not every feature has been tested in every mission, so expect some bugs.
 > [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the ones we know about, and [TESTING.md](TESTING.md) shows what to check and how to send logs.
 
@@ -27,7 +27,7 @@ It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
 - **BROWSE INVASIONS** is a new button that lists only sessions with a seat for an invader.
 - **BROWSE GAMES searches worldwide** instead of only nearby regions.
 - **Private Lobby is off by default**, so friends can find the lobby.
-- **Everyone needs the mod.** A joiner without it is told so in the lobby chat, then removed.
+- **Everyone needs the mod.** A joiner without it is told so in the chat after about 20 seconds, then removed about 15 seconds later.
 - **A partner who joins late** starts beside the host, not beside the invader.
 - **A short cooloff between invasions.** When an invasion ends, the host's lobby is closed to new joiners for 30 seconds.
 

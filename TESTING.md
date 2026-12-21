@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.8.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.9.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -25,6 +25,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] **BROWSE GAMES** finds lobbies from other regions. Note where each of you is.
 - [ ] A new lobby is not private by default.
 - [ ] A third player can join, and a fourth is refused.
+- [ ] A player without the mod who joins is told so in the chat, then removed about 15 seconds later. The host's game keeps running. Check this in the lobby and during a mission.
 - [ ] Axis characters have German heads, both on the character screen and in the mission.
 - [ ] The invader arrives in the mission as the chosen character, not as Harry Hawker. Check this on a DLC mission especially.
 

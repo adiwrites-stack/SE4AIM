@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.9 (21 December 2026)
+
+- **Changed: how a player without the mod is removed.** A host's game crashed as SE4AIM was removing a player who had joined without the mod. The chat message and the removal now run as part of the game's own work instead of alongside it, which was the likely cause.
+
+What players see is the same: a joiner without the mod is told in the chat, then removed about 15 seconds later. This has not been played yet, so please report it if the host's game still crashes. The host is the one who needs this fix, but everyone should use the same version. ON THE DOUBLE is unchanged (version 2).
+
 ## 0.6.8 (21 December 2026)
 
 - **Fixed: TIME OF DAY did nothing on some machines.** Time of Day could fail to get the memory it needs in the game. That player always saw the mission's normal time, and when they hosted, so did everyone else. SE4AIM now sets that memory aside as soon as the game starts.

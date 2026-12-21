@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.8.
+These are the problems we already know about in the current version, 0.6.9.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -42,6 +42,7 @@ Please tell us if you still see any of these:
 - Loading an ON THE DOUBLE save gives a black screen. Changed in 0.6.6.
 - Continue Campaign still goes to ON THE DOUBLE or Compound in the normal game, on Bazzite or another Linux system. Changed in 0.6.6 and checked on Windows only.
 - A mission is too dark at night, or its sky or light looks wrong at a chosen TIME OF DAY. Changed in 0.6.7.
+- The host's game crashes when a player without the mod joins and is removed. Changed in 0.6.9.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
 
