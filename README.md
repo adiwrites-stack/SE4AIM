@@ -7,7 +7,7 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **The current version is 0.6.9.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
+> **The current version is 0.6.10.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
 > It has been played on three machines, but not every feature has been tested in every mission, so expect some bugs.
 > [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the ones we know about, and [TESTING.md](TESTING.md) shows what to check and how to send logs.
 
@@ -95,14 +95,16 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
 ### Housekeeping
 
 - **Starts everything for you.** SE4AIM starts Steam if it isn't running, then starts the game.
-- **Tells you about updates.** The window shows the running version in green. If a newer version is on GitHub, a yellow line says so.
+- **Its name and version on the main menu,** at the right end of the bar that holds EXIT GAME.
+- **Tells you about updates.** The window shows the running version in green. If a newer version is on GitHub, a yellow line says so, and the main menu shows NEW VERSION under the mod's name. NEW MISSION or MISSION UPDATE shows there when [se4-missions](https://github.com/adiwrites-stack/se4-missions) has a mission you don't have, or a newer version of one.
 - **Your screen's refresh rate.** When SE4AIM starts the game, it starts it at your main monitor's refresh rate, so a fast screen isn't held at 60 Hz.
 - **Puts the game back when it exits.** It changes the game only in memory while it runs and never edits the game's own files. The one thing it edits is Continue Campaign in your profile, described below.
 - **Keeps added missions out of the normal game.** After you play ON THE DOUBLE, Continue Campaign goes to the mission of your newest normal save. SE4AIM sets this in your game profile once the game has closed, so leave its window open until then. It keeps the profile from before as `slot0.sav.before_continue_fix` and `slot1.sav.before_continue_fix`, in the game's save folder.
-- **A tidy game folder.** The mod adds only its own executable and three folders next to it:
+- **A tidy game folder.** The mod adds only its own executable and four folders next to it:
   - `config\`
   - `log\`
   - `missions\`
+  - `baked_cache\`: night versions of some missions' lighting for TIME OF DAY, made the first time each is needed (about 40 to 140 MB each)
 
 ## Requirements
 
@@ -131,7 +133,7 @@ SE4AIM is a small Windows program that waits for Sniper Elite 4 to start, then c
 
 - **Game files:** it does not edit, replace or redistribute any of them.
 - **Its own changes:** they are undone when you close it.
-- **Network:** its only internet connection of its own is the update check. At start it asks GitHub which release is the latest.
+- **Network:** its only internet connections of its own are the update checks. At start it asks GitHub which SE4AIM release is the latest, and reads the list of missions in se4-missions. Nothing is downloaded.
 
 ## Legal
 

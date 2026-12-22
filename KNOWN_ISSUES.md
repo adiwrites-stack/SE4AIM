@@ -1,6 +1,6 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.6.9.
+These are the problems we already know about in the current version, 0.6.10.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
@@ -41,7 +41,8 @@ Please tell us if you still see any of these:
 - The game runs at 60 Hz on a faster screen. Changed in 0.6.5, when SE4AIM starts the game. A game started before SE4AIM keeps its rate.
 - Loading an ON THE DOUBLE save gives a black screen. Changed in 0.6.6.
 - Continue Campaign still goes to ON THE DOUBLE or Compound in the normal game, on Bazzite or another Linux system. Changed in 0.6.6 and checked on Windows only.
-- A mission is too dark at night, or its sky or light looks wrong at a chosen TIME OF DAY. Changed in 0.6.7.
+- A mission is too dark at night, or its sky or light looks wrong at a chosen TIME OF DAY. Changed in 0.6.7, and for the nights of Missions 6, 10 and 11 in 0.6.10.
+- The game crashes during a session. Changed in 0.6.10, where several of the likely causes were made safer.
 - The host's game crashes when a player without the mod joins and is removed. Changed in 0.6.9.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.

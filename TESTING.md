@@ -1,6 +1,6 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.9.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.10.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
 Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
@@ -37,6 +37,8 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] **TIME OF DAY:** the mission starts at the chosen time on every player's screen. At night, soldiers notice you from less far away.
   - [ ] The row never shows NOT AVAILABLE. If it does, please send us your `log` folder.
   - [ ] The nights of Missions 1, 3, 6, 10 and 13 are dark, but you can still see where you are going.
+  - [ ] At night in Missions 6, 10 and 11, rooms, tunnels and shade are dark but not black, and Mission 11's far mountains aren't lit by a warm sun.
+  - [ ] The first night in Missions 3, 6, 10 and 11 may take a few seconds longer to load. The next time it should be quicker.
   - [ ] The days of Missions 4, 8 and 12 look natural. In Mission 4 the far mountains fade into the sky.
 - [ ] **PvP scope glint** on and off: does a scope aimed at you glint?
 - [ ] **PvP tagging** on and off: can you tag another player with binoculars?
@@ -118,7 +120,8 @@ The mission files must be in `bin\missions\on_the_double\` on every player's mac
 
 - [ ] ON THE DOUBLE appears in the DLC missions list, with its own title and description.
 - [ ] The opening briefing plays with its spoken lines.
-- [ ] You can find and search the partisan spy's body, and read his letter.
+- [ ] You can find and search the partisan spy's body, and read his letter. When you reach the body, you hear "The informant. I'm sorry.", also after loading a save.
+- [ ] The Major's document says "inform Il Duce".
 - [ ] You can find Harry Hawker and follow him while he escapes. He speaks his lines.
 - [ ] Major Geier, the Count and Harry's body double are where the objectives say.
 - [ ] The mission can be finished.
@@ -128,6 +131,7 @@ The mission files must be in `bin\missions\on_the_double\` on every player's mac
 
 ### General
 
+- [ ] The main menu shows AXIS INVASION MODE (AIM) and the version at the right end of the bar that holds EXIT GAME.
 - [ ] The SE4AIM window shows the version in green. When you have the latest version, there is no yellow line about a newer one.
 - [ ] The game runs as smoothly as without the mod.
 - [ ] On a screen faster than 60 Hz, the game runs at the screen's rate when SE4AIM starts it.

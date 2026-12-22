@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.10 (22 December 2026)
+
+- **TIME OF DAY: darker places at night are fixed.** In the nights of Missions 6, 10 and 11, rooms, tunnels and shade were almost black, and Mission 11's far mountains kept a warm daytime glow. They now use a night version of the mission's lighting, as Mission 3 already did. SE4AIM makes it the first time it's needed, which takes a few seconds, and keeps it in a new `baked_cache` folder. Looks you changed in `SE4AIM_tod.ini` are kept.
+- **The mod's name and version on the main menu,** at the right end of the bar that holds EXIT GAME. Under it, NEW VERSION shows when there is a newer SE4AIM, and NEW MISSION or MISSION UPDATE when se4-missions has something you don't have. SE4AIM reads that mission list from GitHub at start, and downloads nothing.
+- **ON THE DOUBLE version 3.** The spy's body is in a new place, and "The informant. I'm sorry." now plays when you reach it, also after loading a save. The Major's document now says "inform Il Duce".
+- **Fewer ways to crash.** Several things the mod did alongside the game now happen as part of the game's own work: the chat lines, leaving to the menu, the bleedout countdown and ON THE DOUBLE's events. Changes to the game's code are made only when no game thread is running through them. Memory near the game is set aside once at the start, and nothing is freed while the game runs.
+
+The menu text and the spy line were seen working in play before they went into this build. The spy's new place, the new night looks, the crash fixes and this build as a whole haven't been played yet. Every player in the session should use this version.
+
 ## 0.6.9 (21 December 2026)
 
 - **Changed: how a player without the mod is removed.** A host's game crashed as SE4AIM was removing a player who had joined without the mod. The chat message and the removal now run as part of the game's own work instead of alongside it, which was the likely cause.

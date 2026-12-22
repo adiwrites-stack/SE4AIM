@@ -62,7 +62,8 @@ Steam may show the entry without artwork. You can set your own in the entry's pr
 `bin\config\three_core.ini` holds the mod's settings. The mod creates it on first start, and the file explains each line.
 If you change it, make the same change on every player's machine.
 The one exception is `refresh_hz`, the refresh rate the game starts with, which belongs to each machine. Leave it at `0` to use your main monitor's rate, or set a number such as `144` if the game is on another monitor.
-`bin\config\SE4AIM_tod.ini` holds the look of each mission at each TIME OF DAY: its sky, light, fog and lamps. It explains each value too. Before 0.6.7 it was in `bin`; SE4AIM moves it the next time it starts.
+`bin\config\SE4AIM_tod.ini` holds the look of each mission at each TIME OF DAY: its sky, light, fog and lamps.
+Some nights use a night version of the mission's lighting. SE4AIM makes it the first time it's needed, which takes a few seconds, and keeps it in `bin\baked_cache\` for next time. It explains each value too. Before 0.6.7 it was in `bin`; SE4AIM moves it the next time it starts.
 The mod keeps some other small files in `config\`, for example the last character you chose.
 
 ## Adding missions
@@ -106,7 +107,7 @@ The logs can contain Steam player names, so check them before you post them publ
 ## Removing the mod
 
 1. Close the game and the SE4AIM window.
-2. Delete `SE4AIM.exe` and the `config`, `log` and `missions` folders from `bin`.
+2. Delete `SE4AIM.exe` and the `config`, `log`, `missions` and `baked_cache` folders from `bin`.
    If there is an `aim_saves` folder, it is from 0.6.5 and may still hold ON THE DOUBLE saves. Delete it too if you don't want them.
 3. Remove the non-Steam entry from your Steam library.
 
