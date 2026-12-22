@@ -18,7 +18,7 @@ It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
 
 ### The session
 
-- **Three players in a campaign mission:** the host, one Allied partner and one Axis invader. The game normally allows two.
+- **Three players in a campaign mission:** the host, one Allied partner and one Axis invader. The game normally allows two. If the host would prefer having three allied players in the session (firstly good for you for having friends), then changing the Set Parameters option for the Allow Invasion option to Off will allow three co-op players.
 - **Choose your side on the character screen.** The screen gets ALLIED and AXIS tabs.
   - The host always plays an Allied character.
   - Joining through **BROWSE INVASIONS** puts you on the AXIS tab as the invader.
