@@ -28,6 +28,7 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 
 ## Joining
 
+- **With INVADERS OFF, the third player may not start next to the other two.** This can happen when three Allied players are together in the pre-mission area and the mission then starts.
 - **Different SE4AIM versions are not refused.** The host removes a joiner who doesn't have the mod, but doesn't compare version numbers. Check that everyone has the same version.
 - **The invader can stay in the lobby's player list for about 15 seconds** after an invasion ends.
 
