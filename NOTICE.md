@@ -45,6 +45,7 @@ If you are a rights holder and believe something here infringes your rights, ple
 
 - **Its only internet connections of its own are the update checks.** At start SE4AIM asks GitHub which SE4AIM release is the latest, and reads the list of missions in se4-missions. Those requests are all it sends, it downloads nothing, and it sends nothing to the author. GitHub sees it as any visit to a web page, with your IP address. If GitHub can't be reached, the mod works as normal.
 - **The game's networking:** the lobby and the co-op session are the game's own, through Steam, and work as they normally do.
+- **Players you met and players you block:** the mod keeps two text files in the game's `bin\config\` folder on your own PC. `recent_players.txt` has the Steam ID, name and date of the last 20 players you met, and `blocked_players.txt` has the players you blocked. They are never sent anywhere.
 - **Logs:** the mod writes log files to the game's `bin\log\` folder on your own PC. They can contain Steam player names. They are only shared if you choose to share them.
 
 ## Licence

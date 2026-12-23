@@ -1,9 +1,9 @@
 # Testing Axis Invasion Mode
 
-The first people to play SE4AIM are its testers. Thank you! The current version is 0.6.10.
+The first people to play SE4AIM are its testers. Thank you! The current version is 0.7.0.
 This page lists what is worth checking, and how to send logs when something goes wrong.
 
-Many features have only been checked on one machine, or not yet played at all. A report that something **worked** is as useful as one that it didn't.
+Everything on the 0.6.10 version of this list passed on a DirectX 12 test build, in two- and three-player sessions. The items marked **(new)** were added for 0.7.0. Your machine may still behave differently, so a report that something **worked** is as useful as one that it didn't.
 
 ## Before you start
 
@@ -17,6 +17,11 @@ Many features have only been checked on one machine, or not yet played at all. A
 
 Tick off what you tried and note what you saw. For each item, also note which player you were.
 
+### Starting the game
+
+- [ ] **(new)** SE4AIM starts the DirectX 12 version of the game by itself, and the main menu shows the mod's name and version.
+- [ ] **(new)** With a controller, the main menu keeps working and follows what you highlight, also after a mission.
+
 ### Lobby and joining
 
 - [ ] **BROWSE INVASIONS** finds the host's lobby, and joining from it gives you only the AXIS tab on the character screen.
@@ -24,24 +29,36 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] The host can only pick an Allied character.
 - [ ] **BROWSE GAMES** finds lobbies from other regions. Note where each of you is.
 - [ ] A new lobby is not private by default.
+- [ ] **(new)** The lobby is listed under the host's own game name, or their Steam name, with "(AIM)" after it. Check this with a long name too.
 - [ ] A third player can join, and a fourth is refused.
+- [ ] **(new)** While an invader is in the lobby or the mission, BROWSE INVASIONS doesn't list it. It is listed again after they leave.
+- [ ] **(new)** If two players join as the invader at almost the same time, the second is told the seat is taken and gets only the ALLIED tab.
 - [ ] A player without the mod who joins is told so in the chat, then removed about 15 seconds later. The host's game keeps running. Check this in the lobby and during a mission.
 - [ ] Axis characters have German heads, both on the character screen and in the mission.
 - [ ] The invader arrives in the mission as the chosen character, not as Harry Hawker. Check this on a DLC mission especially.
 
+### Player profiles and the block list
+
+- [ ] **(new)** With three players, PLAYER PROFILES in the pause menu opens a player's card, and NEXT PLAYER switches to the other one.
+- [ ] **(new)** BLOCK PLAYER asks you to press again, then the button changes to UNBLOCK PLAYER. UNBLOCK PLAYER takes them off the list.
+- [ ] **(new)** A player you blocked is removed a moment after joining a game you host. Agree this with a friend first, and unblock them afterwards.
+
 ### Lobby options (SET MISSION PARAMETERS)
 
-- [ ] The row appears in the host's lobby, and joiners see the host's choices.
+- [ ] The row is in the host's lobby in the place of CHOOSE DIFFICULTY, nothing below it overlaps, and joiners see the host's choices.
+- [ ] **(new)** **DIFFICULTY:** each choice is the one the mission is played at. CUSTOM adds a CUSTOMISE DIFFICULTY row that opens the game's own pages.
+- [ ] **(new)** Leaving the page without choosing CUSTOM doesn't change the difficulty to CUSTOM.
 - [ ] **INVADERS OFF:** the AXIS tab is locked, and the lobby doesn't appear in BROWSE INVASIONS.
 - [ ] **INVADERS ON:** the invader can join again.
 - [ ] **TIME OF DAY:** the mission starts at the chosen time on every player's screen. At night, soldiers notice you from less far away.
   - [ ] The row never shows NOT AVAILABLE. If it does, please send us your `log` folder.
-  - [ ] The nights of Missions 1, 3, 6, 10 and 13 are dark, but you can still see where you are going.
-  - [ ] At night in Missions 6, 10 and 11, rooms, tunnels and shade are dark but not black, and Mission 11's far mountains aren't lit by a warm sun.
-  - [ ] The first night in Missions 3, 6, 10 and 11 may take a few seconds longer to load. The next time it should be quicker.
-  - [ ] The days of Missions 4, 8 and 12 look natural. In Mission 4 the far mountains fade into the sky.
+  - [ ] The nights of Missions 1, 3, 5, 6, 8, 10, 11 and 13 are dark, but you can still see where you are going. Rooms, tunnels and shade are dark but not black.
+  - [ ] **(new)** The nights of Missions 3 and 6 have a glow and rays around the moon.
+  - [ ] The first night in Mission 3 may take a few seconds longer to load. The next time it should be quicker.
+  - [ ] The days of Missions 4, 6, 7 and 12 look natural. **(new)** In Missions 4 and 7 the sun isn't a black circle.
 - [ ] **PvP scope glint** on and off: does a scope aimed at you glint?
-- [ ] **PvP tagging** on and off: can you tag another player with binoculars?
+  - [ ] **(new)** With it on, the glint stays for as long as the other player aims at you, and is smaller than an enemy sniper's.
+- [ ] **PvP tagging** on and off: can you tag another player with binoculars? The tag goes after 10 seconds.
 
 ### The invader's arrival
 
@@ -50,6 +67,7 @@ Tick off what you tried and note what you saw. For each item, also note which pl
 - [ ] The invader does **not** arrive inside a wall, under the ground or at the edge of the map. If they do, note the mission and roughly where.
 - [ ] A partner who joins after the invader is already in the mission starts beside the host.
 - [ ] If the partner is still loading, the invader still arrives far from them.
+- [ ] **(new)** The Allied partner always starts beside the host, with or without an invader, and their screen isn't black for more than about 20 seconds.
 
 ### Hiding and the soldiers
 
@@ -65,13 +83,16 @@ Tick off what you tried and note what you saw. For each item, also note which pl
   - [ ] The invader can melee-kill an Allied player.
   - [ ] An Allied player can melee-kill the invader.
   - [ ] Try each from behind and from the front.
+  - [ ] **(new)** The invader gets no takedown prompt on German soldiers.
+- [ ] **(new)** A shot that hits another player without downing them doesn't start the mod's kill cam. One that downs them can, on the shooter's screen only.
 - [ ] The two Allied players can't hurt each other by shooting or melee, unless the difficulty has friendly fire on.
 - [ ] **Mines:**
-  - [ ] A mine shows its icon only to the player who placed it.
-  - [ ] It goes off when another player walks into it, and never for the player who placed it.
-- [ ] **Environment tags:**
-  - [ ] A tag is seen only by the player who placed it.
-  - [ ] Placing one shows its distance in your chat box. Is the distance right?
+  - [ ] **(new)** An Allied player's mine goes off for the invader, and not for either Allied player. The other Allied player can defuse it.
+  - [ ] **(new)** The invader's mine goes off for both Allied players, and never for the invader.
+- [ ] **Soldier and environment tags:**
+  - [ ] **(new)** The two Allied players see each other's tags.
+  - [ ] **(new)** The invader doesn't see the Allied players' tags, and they don't see the invader's.
+  - [ ] Placing an environment tag shows its distance in your chat box. Is the distance right?
 
 ### Intel, objectives and the ending
 
@@ -123,6 +144,7 @@ The mission files must be in `bin\missions\on_the_double\` on every player's mac
 - [ ] You can find and search the partisan spy's body, and read his letter. When you reach the body, you hear "The informant. I'm sorry.", also after loading a save.
 - [ ] The Major's document says "inform Il Duce".
 - [ ] You can find Harry Hawker and follow him while he escapes. He speaks his lines.
+- [ ] **(new)** "Help Harry escape" completes about 30 m past the gate, after he thanks you.
 - [ ] Major Geier, the Count and Harry's body double are where the objectives say.
 - [ ] The mission can be finished.
 - [ ] Afterwards, the normal Overwatch map Compound still has its usual name.

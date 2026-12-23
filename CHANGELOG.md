@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.7.0 (23 December 2026)
+
+**From 0.7.0, all development effort goes into the DirectX 12 version of the game.** 0.6.10 is the last version for DirectX 11, and it stays available on the [releases page](https://github.com/adiwrites-stack/SE4AIM/releases/tag/v0.6.10).
+If you really need a DirectX 11 version, contact me by [opening an issue](https://github.com/adiwrites-stack/SE4AIM/issues), and I will see what I can do closer to the 1.0 release.
+
+- **The mod now runs on the DirectX 12 version of the game.** SE4AIM starts it for you.
+- **Kill cams between players:** the mod's kill cam plays only for a shot that downs the other player. Before, any hit could start one. It plays on the shooter's screen only.
+- **TIME OF DAY was rebuilt for DirectX 12,** with new looks for the missions. Only Mission 3's night lighting is still kept on disk. Files for other missions in `baked_cache` are from 0.6.10 and can be deleted.
+- **SET MISSION PARAMETERS takes the place of CHOOSE DIFFICULTY** in the co-op lobby, so the rows below it no longer move. DIFFICULTY is its first row, and CUSTOMISE DIFFICULTY opens the game's own pages. Leaving the page no longer changes the difficulty to CUSTOM.
+- **Traps go by side.** An Allied player's mine no longer goes off for the other Allied player.
+- **The Allied players share their soldier and environment tags.** The invader doesn't see them, and they don't see the invader's.
+- **The PvP scope glint stays on** while the other player aims at you, instead of flashing once. It is also half the size: see [INSTALL.md](INSTALL.md) if you are updating.
+- **PvP tags go after 10 seconds** on slower machines too.
+- **The invader can't melee-kill German soldiers.**
+- **PLAYER PROFILES** in the pause menu works with three players, with NEXT PLAYER to switch between them.
+- **Block list.** BLOCK PLAYER keeps a player out of the games you host.
+- **The lobby has your own name again,** with "(AIM)" after it.
+- **BROWSE INVASIONS doesn't list a lobby that already has an invader.** If two join at almost the same time, the second plays an Allied character.
+- **The Allied partner always starts beside the host,** and black screens during an arrival end on time.
+- **Sounds near the invader:** hiding the invader's own sounds no longer also drops other players' sounds.
+- **Menus:** the mod waits for the game to finish loading its menus before adding to them. This is meant to fix a controller that stopped working in the main menu.
+- **ON THE DOUBLE:** "Help Harry escape" completes about 30 m past the gate. The mission files are unchanged (version 3).
+
+Most of this was played in test builds with two and three players, on Windows and Bazzite. 0.7.0 itself is the last of those builds with the version number and the new glint size built in, and hasn't been played as such. Not confirmed in play yet: a blocked player being removed, "Help Harry escape" completing earlier, the controller fix, and the new moon rays (Missions 3 and 6) and sun (Missions 4 and 7).
+
 ## 0.6.10 (22 December 2026)
 
 - **TIME OF DAY: darker places at night are fixed.** In the nights of Missions 6, 10 and 11, rooms, tunnels and shade were almost black, and Mission 11's far mountains kept a warm daytime glow. They now use a night version of the mission's lighting, as Mission 3 already did. SE4AIM makes it the first time it's needed, which takes a few seconds, and keeps it in a new `baked_cache` folder. Looks you changed in `SE4AIM_tod.ini` are kept.
