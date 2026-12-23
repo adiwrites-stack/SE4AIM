@@ -9,6 +9,7 @@ If you really need a DirectX 11 version, contact me by [opening an issue](https:
 - **Kill cams between players:** the mod's kill cam plays only for a shot that downs the other player. Before, any hit could start one. It plays on the shooter's screen only.
 - **TIME OF DAY was rebuilt for DirectX 12,** with new looks for the missions. Only Mission 3's night lighting is still kept on disk. Files for other missions in `baked_cache` are from 0.6.10 and can be deleted.
 - **SET MISSION PARAMETERS takes the place of CHOOSE DIFFICULTY** in the co-op lobby, so the rows below it no longer move. DIFFICULTY is its first row, and CUSTOMISE DIFFICULTY opens the game's own pages. Leaving the page no longer changes the difficulty to CUSTOM.
+- **Fixed in the updated 0.7.0 download (23 December):** SET MISSION PARAMETERS could show a different difficulty from the one chosen when the lobby was created. For example, SNIPER ELITE showed as CUSTOM. It now reads the difficulty the same way as the game's own lobby. Not confirmed in play yet.
 - **Traps go by side.** An Allied player's mine no longer goes off for the other Allied player.
 - **The Allied players share their soldier and environment tags.** The invader doesn't see them, and they don't see the invader's.
 - **The PvP scope glint stays on** while the other player aims at you, instead of flashing once. It is also half the size: see [INSTALL.md](INSTALL.md) if you are updating.

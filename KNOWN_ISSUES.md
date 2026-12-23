@@ -41,6 +41,7 @@ Please tell us if you still see any of these:
 - The sun is a black circle in the day versions of Missions 4 and 7. Changed in 0.7.0, which also adds moon rays to the nights of Missions 3 and 6.
 - The game crashes during a session. Changed in 0.6.10, where several of the likely causes were made safer.
 - A controller stops working in the main menu, or the menu doesn't follow what you highlight. Changed in 0.7.0.
+- SET MISSION PARAMETERS shows a different difficulty from the one chosen when the lobby was created. Changed in the updated 0.7.0 download of 23 December. If you downloaded 0.7.0 before that, download it again.
 - A player on your block list can stay in a game you host. The block list is new in 0.7.0, and the removal hasn't been seen in play yet.
 - In ON THE DOUBLE, "Help Harry escape" completes only at the far corner. From 0.7.0 it should complete about 30 m past the gate.
 - A controller can't select the options in SET MISSION PARAMETERS.
