@@ -4,7 +4,7 @@ about: Something in Axis Invasion Mode did not work as expected
 labels: bug
 ---
 
-**SE4AIM version** (shown in the SE4AIM window when it starts):
+**SE4AIM version** (shown at the bottom right of the main menu):
 
 **Which player were you?** Host / Allied partner / Invader
 

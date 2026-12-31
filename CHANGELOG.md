@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.7.1 (31 December 2026)
+
+**Update `SE4AIM.exe` and the `missions` folder together.** This version needs version 4 of ON THE DOUBLE, and version 4 needs this version.
+
+- **Axis traps no longer go off for the invader.** The soldiers' tripmines and landmines pass the invader over, as the soldiers already did. A blast that someone else sets off still hurts.
+- **The invader can no longer play the mission.** They can't search bodies or ammo crates, pick up ammo or other items, carry or booby-trap bodies, place satchel charges, use generators, or set off objectives and their speech.
+- **COSMETICS,** a new page with headwear for your Allied and your Axis sniper, colours for six of the hats, and titles.
+- **An Axis loadout and character of your own,** with AXIS LOADOUT on the loadout page.
+- **AIM REWARDS, optional and off until you tick it.** Wins and losses against other snipers count towards the [leaderboard](https://aimleaderboard.com), hat colours, earned titles and the month's gold and camouflage top hats. [NOTICE.md](NOTICE.md#your-data) says what is sent and shown.
+- **Messages on the screen:** ENEMY SNIPER HAS INVADED for the Allied players, INVADING AN ENEMY SNIPER for the invader, and YOUR PARTNER HAS JOINED.
+- **You are told when the host is on your block list,** in the lobby chat and on the screen. Only you see it.
+- **SE4AIM has no window any more.** It runs in the background and writes to its log. A message box appears only if it can't start or is already running.
+- **ON THE DOUBLE version 4:**
+  - Harry finds his own way out. He hides from soldiers, waits for a gap, and runs when it's clear.
+  - The mission is lost if Harry can't get out.
+  - Compound's optional objectives are back: "Kill the Snipers" and "Neutralise the munition trucks".
+  - Fixed: the last objective was called "Find the Partisan spy". It now tells you to get to the extraction point ([issue 3](https://github.com/adiwrites-stack/SE4AIM/issues/3)).
+- **Fixed: the invader could see the host's place for a moment** before arriving at their own.
+- **The refresh rate setting is gone.** The DirectX 12 version of the game ignores it.
+
+Most of this was played in test builds, and this exact build passes its self-tests but hasn't been played yet. Not confirmed in play: Harry waiting while the officer escorting him is alive, the new name of the last objective, landmines (only tripmines came up in the test), rigging a generator, and the block list message.
+
 ## 0.7.0 (23 December 2026)
 
 **From 0.7.0, all development effort goes into the DirectX 12 version of the game.** 0.6.10 is the last version for DirectX 11, and it stays available on the [releases page](https://github.com/adiwrites-stack/SE4AIM/releases/tag/v0.6.10).

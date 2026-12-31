@@ -1,15 +1,16 @@
 # Known issues
 
-These are the problems we already know about in the current version, 0.7.0.
+These are the problems we already know about in the current version, 0.7.1.
 You don't need to report them again, unless you see something different from what is described here.
 
 Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 
 ## The invader and the Germans
 
-- **The invader sets off mines placed by the Axis.** The soldiers ignore the invader, but their traps don't.
+- **An Axis trap that someone else sets off still hurts the invader** if they are close to it. The invader doesn't set the traps off.
 - **The invader can't walk through German soldiers.** They still block the way, for example in doorways and on stairs.
 - **Partisans are not handled yet.** In missions with partisans, they may react to the invader and start a fight.
+- **Some prompts still show for the invader,** such as the one to place a satchel charge. They do nothing.
 
 ## Between players
 
@@ -20,6 +21,7 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 
 - **Allagra Fortress:** the ending has no special handling for an invader yet.
 - **ON THE DOUBLE** is designed for one Allied player, with or without an invader. It has not been tested with an Allied partner.
+- **ON THE DOUBLE version 4 and SE4AIM 0.7.1 need each other.** With an older SE4AIM or an older copy of the mission, ON THE DOUBLE is missing from the DLC missions. Update both.
 - **ON THE DOUBLE from a save:** Harry's two guards may stand well away from him, or walk off, after a save is loaded.
 - **Crashes and freezes whose cause isn't known.** All of these were rare. If the game crashes, copy the `log` folder before you start SE4AIM again, because each start overwrites it.
   - In a 0.7 test build, the invader's game closed once, on Bazzite, just after the host left the lobby.
@@ -46,10 +48,7 @@ Please tell us if you still see any of these:
 - In ON THE DOUBLE, "Help Harry escape" completes only at the far corner. From 0.7.0 it should complete about 30 m past the gate.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
-
-## Not in the mod yet
-
-These are missing features, not faults:
-
-- A message on screen when an invader joins.
-- A German loadout for the invader. For now the invader uses their own loadout.
+- In ON THE DOUBLE, Harry walks off or doubles back. In 0.7.1 he finds his way in a new way. One part hasn't been tested: him waiting in cover while the officer escorting him is still alive.
+- In ON THE DOUBLE, the last objective is called "Find the Partisan spy". From 0.7.1 it should tell you to get to the extraction point.
+- Axis landmines go off for the invader. In a test, tripmines no longer did; no landmine came up, but they work the same way.
+- The invader rigs a generator to explode. Generators are meant to be blocked. Hiding noise with one was tried and is blocked.

@@ -25,7 +25,7 @@ You should see `SniperElite4_DX12.exe` in it.
    Without it, the mod works but ON THE DOUBLE is left out. See [Adding missions](#adding-missions).
 
 **Updating from an earlier version?** Close the game and SE4AIM, then replace both `SE4AIM.exe` and `bin\missions\on_the_double\`.
-0.7.0 comes with version 3 of ON THE DOUBLE, the same as 0.6.10. Your settings in `config\` are kept.
+0.7.1 comes with version 4 of ON THE DOUBLE. **Replace both:** with only one of them updated, ON THE DOUBLE is left out of the DLC missions. Your settings in `config\` are kept.
 
 **The scope glint's size, when updating from 0.6.x.** The PvP scope glint is now half the size, but SE4AIM keeps the settings you already have.
 To get the new size, close SE4AIM, open `bin\config\three_core.ini` in Notepad, and change `pvp_scope_glint_size=35` to `pvp_scope_glint_size=18`.
@@ -51,9 +51,9 @@ Steam may show the entry without artwork. You can set your own in the entry's pr
 ## 4. Play
 
 1. Start **Sniper Elite 4: Axis Invasion Mode** from your Steam library, not the normal Sniper Elite 4 entry.
-2. A small console window opens and starts the DirectX 12 version of Sniper Elite 4 through Steam. It starts Steam too if it isn't running yet.
+2. SE4AIM starts the DirectX 12 version of Sniper Elite 4 through Steam. It starts Steam too if it isn't running yet.
    Your play time and achievements still count for Sniper Elite 4.
-3. Leave that window open while you play. It closes by itself when the game closes.
+3. SE4AIM has no window. When it is working, the main menu shows AXIS INVASION MODE (AIM) and the version at the bottom right. It closes by itself when the game closes.
 4. To play without the mod, start the normal Sniper Elite 4 entry instead.
    If the DirectX 12 version of the game is already running, start SE4AIM and it attaches to it.
 
@@ -68,12 +68,13 @@ Steam may show the entry without artwork. You can set your own in the entry's pr
 
 `bin\config\three_core.ini` holds the mod's settings. The mod creates it on first start, and the file explains each line.
 If you change it, make the same change on every player's machine.
-The one exception is `refresh_hz`, the refresh rate the game starts with, which belongs to each machine. Leave it at `0` to use your main monitor's rate, or set a number such as `144` if the game is on another monitor.
+`refresh_hz`, from older versions, no longer does anything: the DirectX 12 version of the game ignores it.
 `bin\config\SE4AIM_tod.ini` holds the look of each mission at each TIME OF DAY: its sky, light, fog and lamps.
 It explains each value too. Looks you changed yourself are kept when you update.
 Mission 3's night uses a night version of the mission's lighting. SE4AIM makes it the first time it's needed, which takes a few seconds, and keeps it in `bin\baked_cache\` for next time.
 `bin\config\blocked_players.txt` is your block list: one Steam ID to a line. BLOCK PLAYER and UNBLOCK PLAYER in the game change it, or you can edit it yourself.
 To block someone you met earlier, copy their line from `recent_players.txt`, which lists the last 20 players you met.
+`bin\config\aim_rewards.txt` is there only if you ticked AIM REWARDS. It holds the key that lets your game report your results, so don't share that file.
 The mod keeps some other small files in `config\`, for example the last character you chose.
 
 ## Adding missions
@@ -117,20 +118,22 @@ The logs can contain Steam player names, so check them before you post them publ
 
 ## Removing the mod
 
-1. Close the game and the SE4AIM window.
-2. Delete `SE4AIM.exe` and the `config`, `log`, `missions` and `baked_cache` folders from `bin`.
+1. Close the game. SE4AIM closes with it.
+2. Delete `SE4AIM.exe`, `hat_colours.asr` and the `config`, `log`, `missions` and `baked_cache` folders from `bin`.
    If there is an `aim_saves` folder, it is from 0.6.5 and may still hold ON THE DOUBLE saves. Delete it too if you don't want them.
 3. Remove the non-Steam entry from your Steam library.
 
-The mod never changes the game's own files, so nothing else needs undoing. Your saves and profile stay where they are.
+The mod never changes the game's own files, so nothing else needs undoing. If you opted in to AIM REWARDS, you can delete your results at [aimleaderboard.com/manage](https://aimleaderboard.com/manage). Your saves and profile stay where they are.
 If anything looks wrong afterwards, use **Properties** → **Installed Files** → **Verify integrity of game files** on Sniper Elite 4 in Steam.
 
 ## Troubleshooting
 
 | Problem | What to try |
 | --- | --- |
-| The window says "Put SE4AIM.exe in the same folder as SniperElite4_DX12.exe" | Move `SE4AIM.exe` into the game's `bin` folder and fix the non-Steam entry's **Start In**. |
+| A message says "Put SE4AIM.exe in the same folder as SniperElite4_DX12.exe" | Move `SE4AIM.exe` into the game's `bin` folder and fix the non-Steam entry's **Start In**. |
 | The game starts but nothing is changed | Make sure the game is the DirectX 12 version (`SniperElite4_DX12.exe`) and that all players have the same SE4AIM version. |
+| A message says SE4AIM is already running | It has no window, so this is normal if the game is open. If the game is closed, wait a few seconds and try again, or end `SE4AIM.exe` in Task Manager. |
+| ON THE DOUBLE is missing from the DLC missions | `SE4AIM.exe` and `bin\missions\on_the_double\` are from different versions. Replace both with the ones from the latest download. |
 | **TIME OF DAY** shows **NOT AVAILABLE** | Time of Day couldn't start on this machine. Close the game and SE4AIM and start again. If it still shows, please send us the `log` folder. |
 | Antivirus blocks or deletes `SE4AIM.exe` | The mod changes another program's memory while it runs, which some antivirus programs flag. Add an exception only if you trust the download. |
 | Something else | Open an issue with the logs, as described above. |

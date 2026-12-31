@@ -7,7 +7,7 @@ A third player joins as an Axis sniper whose job is to hunt them down.
 The invader is hidden from the Allied players' markers, ignored by the German soldiers, and free to shoot and stab both of them.
 The Allied players have to finish the mission while watching their backs.
 
-> **The current version is 0.7.0, for the DirectX 12 version of the game.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
+> **The current version is 0.7.1, for the DirectX 12 version of the game.** [Download it here](https://github.com/adiwrites-stack/SE4AIM/releases/latest), then follow [INSTALL.md](INSTALL.md).
 > It has been played on three machines, but not every feature has been tested in every mission, so expect some bugs.
 > [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the ones we know about, and [TESTING.md](TESTING.md) shows what to check and how to send logs.
 
@@ -36,6 +36,7 @@ It is not affiliated with or endorsed by Rebellion. See [NOTICE.md](NOTICE.md).
 - **The lobby keeps your own name.** It is the game name you type, or your Steam name, with "(AIM)" after it.
 - **PLAYER PROFILES** in the pause menu works with three players. NEXT PLAYER switches between the others.
 - **Block list.** BLOCK PLAYER on a player's card keeps them out of the games you host. UNBLOCK PLAYER takes them off the list again.
+- **Hosted by someone on your block list?** The mod tells you, in the lobby chat and on the screen, so you can leave if you want to. Only you see it.
 - **A short cooloff between invasions.** When an invasion ends, the host's lobby is closed to new joiners for 30 seconds.
 
 ### Lobby options (SET MISSION PARAMETERS)
@@ -51,7 +52,9 @@ This row takes the place of CHOOSE DIFFICULTY in the co-op lobby. The host's cho
 ### The hunt
 
 - **The invader arrives well away from the Allied players**, at least 200 m from both and next to a German soldier. Their screen stays black until they are there.
-- **The German soldiers ignore the invader.** They don't see or hear the invader and don't treat the invader as a threat.
+- **Messages on the screen.** The Allied players see ENEMY SNIPER HAS INVADED, the invader sees INVADING AN ENEMY SNIPER, and a partner who joins during the mission is announced too. A title you chose changes the line (see [Cosmetics](#cosmetics-and-aim-rewards)).
+- **The German soldiers ignore the invader.** They don't see or hear the invader and don't treat the invader as a threat. Their tripmines and landmines don't go off for the invader either.
+- **The invader is there to hunt, not to play the mission.** The invader can't search bodies or ammo crates, pick up ammo or other items, carry or booby-trap bodies, place satchel charges, use generators, or set off the mission's objectives.
 - **Hidden markers.** On the Allied players' screens the invader's map icon, minimap icon and chevron are hidden. The two Allied players still see each other.
 - **Player against player:**
   - The invader and the Allied players can shoot and melee-kill each other.
@@ -90,6 +93,19 @@ Moving far enough away clears the camp, and the clock starts again.
 
 The paranoia sounds are played by the game from its own sound files. The mod ships no game audio.
 
+### Cosmetics and AIM REWARDS
+
+**COSMETICS** is a new page, opened from the loadout page and the character screen.
+
+- **Headwear for each side,** for example a commando hat, a flat cap, a German helmet or an officer cap. Other players with the mod see it too.
+- **Colours for six of the hats,** including an Italian or German flag design. The plain hats are open to everyone. The colours are unlocked by winning matches with AIM REWARDS on.
+- **Titles** that change the message when you invade or are invaded, such as THE GREY WOLF HAS YOUR SCENT. Four of the titles have to be earned.
+- **An Axis character and loadout of your own.** AXIS LOADOUT on the loadout page switches between your Allied and Axis sniper.
+
+**AIM REWARDS is optional and off until you tick it.** With it on, your wins and losses against other snipers count towards the [leaderboard](https://aimleaderboard.com), the hat colours and the earned titles.
+The month's best Allied sniper gets a gold top hat, and the best invader a camouflage one.
+[NOTICE.md](NOTICE.md#your-data) says what is sent, what is public, and how to delete it.
+
 ### Missions
 
 - The mod reads extra missions from a `missions\` folder next to it.
@@ -97,6 +113,8 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
   - The mission's mechanics are in the mod itself.
 - The first mission is **ON THE DOUBLE**:
   - It is played on the Compound map and is listed with the DLC missions.
+  - Harry finds his own way out while you cover him, and the mission is lost if he can't.
+  - Compound's two optional objectives, the snipers and the munition trucks, are in it too.
   - The story: Harry Hawker has been captured. A partisan spy sent to free him has gone missing. You find out what happened, then cover Harry's escape.
   - The spoken lines are cut at run time from the player's own copy of the game, so the mission files hold no game audio.
 - ON THE DOUBLE comes with the download. Other missions can be installed by hand (see [INSTALL.md](INSTALL.md#adding-missions)).
@@ -106,15 +124,16 @@ The paranoia sounds are played by the game from its own sound files. The mod shi
 
 - **Starts everything for you.** SE4AIM starts Steam if it isn't running, then starts the game.
 - **Its name and version on the main menu,** at the right end of the bar that holds EXIT GAME.
-- **Tells you about updates.** The window shows the running version in green. If a newer version is on GitHub, a yellow line says so, and the main menu shows NEW VERSION under the mod's name. NEW MISSION or MISSION UPDATE shows there when [se4-missions](https://github.com/adiwrites-stack/se4-missions) has a mission you don't have, or a newer version of one.
-- **Your screen's refresh rate.** When SE4AIM starts the game, it starts it at your main monitor's refresh rate, so a fast screen isn't held at 60 Hz.
+- **No window.** SE4AIM runs in the background and closes when the game closes. If it can't start, a message box says why. Everything else goes to its log.
+- **Tells you about updates.** If a newer version is on GitHub, the main menu shows NEW VERSION under the mod's name. NEW MISSION or MISSION UPDATE shows there when [se4-missions](https://github.com/adiwrites-stack/se4-missions) has a mission you don't have, or a newer version of one.
 - **Puts the game back when it exits.** It changes the game only in memory while it runs and never edits the game's own files. The one thing it edits is Continue Campaign in your profile, described below.
-- **Keeps added missions out of the normal game.** After you play ON THE DOUBLE, Continue Campaign goes to the mission of your newest normal save. SE4AIM sets this in your game profile once the game has closed, so leave its window open until then. It keeps the profile from before as `slot0.sav.before_continue_fix` and `slot1.sav.before_continue_fix`, in the game's save folder.
-- **A tidy game folder.** The mod adds only its own executable and four folders next to it:
+- **Keeps added missions out of the normal game.** After you play ON THE DOUBLE, Continue Campaign goes to the mission of your newest normal save. SE4AIM sets this in your game profile once the game has closed, and then closes by itself. It keeps the profile from before as `slot0.sav.before_continue_fix` and `slot1.sav.before_continue_fix`, in the game's save folder.
+- **A tidy game folder.** The mod adds only its own executable, four folders and one file next to it:
   - `config\`
   - `log\`
   - `missions\`
   - `baked_cache\`: the night version of Mission 3's lighting for TIME OF DAY, made the first time it is needed
+  - `hat_colours.asr`: the coloured hats, made on your PC from your own game files each time SE4AIM starts
 
 ## Requirements
 
@@ -142,8 +161,8 @@ The short version:
 SE4AIM is a small Windows program that waits for Sniper Elite 4 to start, then changes the game's rules in memory while you play.
 
 - **Game files:** it does not edit, replace or redistribute any of them.
-- **Its own changes:** they are undone when you close it.
-- **Network:** its only internet connections of its own are the update checks. At start it asks GitHub which SE4AIM release is the latest, and reads the list of missions in se4-missions. Nothing is downloaded.
+- **Its own changes:** they are undone when it closes.
+- **Network:** at start it asks GitHub which SE4AIM release is the latest, and reads the list of missions in se4-missions. It doesn't download updates or missions. If you opt in to AIM REWARDS, it also sends your match results to the rewards server. It makes no other internet connections of its own.
 
 ## Legal
 
