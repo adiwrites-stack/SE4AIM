@@ -48,7 +48,7 @@ Please tell us if you still see any of these:
 - In ON THE DOUBLE, "Help Harry escape" completes only at the far corner. From 0.7.0 it should complete about 30 m past the gate.
 - A controller can't select the options in SET MISSION PARAMETERS.
 - The game crashes as it closes.
-- In ON THE DOUBLE, Harry walks off or doubles back. In 0.7.1 he finds his way in a new way. One part hasn't been tested: him waiting in cover while the officer escorting him is still alive.
+- In ON THE DOUBLE, Harry walks off or doubles back. In 0.7.1 he finds his way in a new way, improved in the updated download of 1 January 2027. If you downloaded 0.7.1 before that, download it again.
 - In ON THE DOUBLE, the last objective is called "Find the Partisan spy". From 0.7.1 it should tell you to get to the extraction point.
 - Axis landmines go off for the invader. In a test, tripmines no longer did; no landmine came up, but they work the same way.
 - The invader rigs a generator to explode. Generators are meant to be blocked. Hiding noise with one was tried and is blocked.

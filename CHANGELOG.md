@@ -17,10 +17,15 @@
   - The mission is lost if Harry can't get out.
   - Compound's optional objectives are back: "Kill the Snipers" and "Neutralise the munition trucks".
   - Fixed: the last objective was called "Find the Partisan spy". It now tells you to get to the extraction point ([issue 3](https://github.com/adiwrites-stack/SE4AIM/issues/3)).
+- **Changed in the updated 0.7.1 download (1 January 2027).** If you downloaded 0.7.1 before that, download it again. Only `SE4AIM.exe` is different.
+  - ON THE DOUBLE: when one of Harry's guards is dead and the other is out of the way, Harry makes for the gate. Before, he waited until both were dead.
+  - ON THE DOUBLE: while he waits, Harry no longer moves to cover farther from the gate.
+  - ON THE DOUBLE: Harry no longer stays crouched after you restart a checkpoint, and his guards find their way back to him better.
+  - COSMETICS: the gold and camouflage top hats are listed only if you have earned them.
 - **Fixed: the invader could see the host's place for a moment** before arriving at their own.
 - **The refresh rate setting is gone.** The DirectX 12 version of the game ignores it.
 
-Most of this was played in test builds, and this exact build passes its self-tests but hasn't been played yet. Not confirmed in play: Harry waiting while the officer escorting him is alive, the new name of the last objective, landmines (only tripmines came up in the test), rigging a generator, and the block list message.
+Most of this was played in test builds, and ON THE DOUBLE was played with the updated download. Not confirmed in play: the two top hats being hidden, the new name of the last objective, landmines (only tripmines came up in the test), rigging a generator, and the block list message.
 
 ## 0.7.0 (23 December 2026)
 

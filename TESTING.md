@@ -171,7 +171,8 @@ The mission files must be in `bin\missions\on_the_double\` on every player's mac
 - [ ] The Major's document says "inform Il Duce".
 - [ ] You can find Harry Hawker and follow him while he escapes. He speaks his lines.
 - [ ] **(new)** Harry makes his own way out: he hides from soldiers, waits, and runs when it's clear. Note anywhere he stops for good, doubles back, or walks past a soldier in plain view.
-- [ ] **(new)** While the officer escorting Harry is still alive, Harry waits in cover and doesn't wander off.
+- [ ] **(new)** With one of Harry's guards dead, Harry waits in cover while the other is near, and makes for the gate once that one is out of the way.
+- [ ] **(new)** After you restart a checkpoint from before the shooting, Harry stands up and walks with his guards again. He may stay crouched for about 10 seconds first.
 - [ ] **(new)** "Kill the Snipers" and "Neutralise the munition trucks" are listed as optional objectives, and count up to 3.
 - [ ] **(new)** At the end, the last objective tells you to get to the extraction point.
 - [ ] "Help Harry escape" completes about 30 m past the gate, after he thanks you.
