@@ -34,9 +34,10 @@ If that line isn't in the file, you don't need to do anything. Each player does 
 Windows may warn that the program is from an unknown publisher, because it isn't signed.
 Choose **More info** → **Run anyway** if you trust the download.
 
-## 3. Add it to Steam as a non-Steam game
+## 3. Add it to Steam as a non-Steam game (optional)
 
-This lets you start the mod from your Steam library like any other game, and keeps the Steam overlay and friends list working.
+You can skip this step on Windows and start `SE4AIM.exe` straight from the `bin` folder.
+Adding it to Steam lets you start the mod from your Steam library like any other game. **It is recommended on Linux and for Big Picture mode.**
 
 1. In Steam, open **Games** → **Add a Non-Steam Game to My Library…**
 2. Click **Browse…**, go to the game's `bin` folder and select `SE4AIM.exe`.
@@ -50,7 +51,7 @@ Steam may show the entry without artwork. You can set your own in the entry's pr
 
 ## 4. Play
 
-1. Start **Sniper Elite 4: Axis Invasion Mode** from your Steam library, not the normal Sniper Elite 4 entry.
+1. Start `SE4AIM.exe` in the `bin` folder. If you added it to Steam, start **Sniper Elite 4: Axis Invasion Mode** from your library instead. Don't use the normal Sniper Elite 4 entry.
 2. SE4AIM starts the DirectX 12 version of Sniper Elite 4 through Steam. It starts Steam too if it isn't running yet.
    Your play time and achievements still count for Sniper Elite 4.
 3. SE4AIM has no window. When it is working, the main menu shows AXIS INVASION MODE (AIM) and the version at the bottom right. It closes by itself when the game closes.
@@ -121,7 +122,7 @@ The logs can contain Steam player names, so check them before you post them publ
 1. Close the game. SE4AIM closes with it.
 2. Delete `SE4AIM.exe`, `hat_colours.asr` and the `config`, `log`, `missions` and `baked_cache` folders from `bin`.
    If there is an `aim_saves` folder, it is from 0.6.5 and may still hold ON THE DOUBLE saves. Delete it too if you don't want them.
-3. Remove the non-Steam entry from your Steam library.
+3. If you added it to Steam, remove the non-Steam entry from your library.
 
 The mod never changes the game's own files, so nothing else needs undoing. If you opted in to AIM REWARDS, you can delete your results at [aimleaderboard.com/manage](https://aimleaderboard.com/manage). Your saves and profile stay where they are.
 If anything looks wrong afterwards, use **Properties** → **Installed Files** → **Verify integrity of game files** on Sniper Elite 4 in Steam.
@@ -130,7 +131,7 @@ If anything looks wrong afterwards, use **Properties** → **Installed Files** �
 
 | Problem | What to try |
 | --- | --- |
-| A message says "Put SE4AIM.exe in the same folder as SniperElite4_DX12.exe" | Move `SE4AIM.exe` into the game's `bin` folder and fix the non-Steam entry's **Start In**. |
+| A message says "Put SE4AIM.exe in the same folder as SniperElite4_DX12.exe" | Move `SE4AIM.exe` into the game's `bin` folder. If you start it from Steam, fix the non-Steam entry's **Start In** too. |
 | The game starts but nothing is changed | Make sure the game is the DirectX 12 version (`SniperElite4_DX12.exe`) and that all players have the same SE4AIM version. |
 | A message says SE4AIM is already running | It has no window, so this is normal if the game is open. If the game is closed, wait a few seconds and try again, or end `SE4AIM.exe` in Task Manager. |
 | ON THE DOUBLE is missing from the DLC missions | `SE4AIM.exe` and `bin\missions\on_the_double\` are from different versions. Replace both with the ones from the latest download. |

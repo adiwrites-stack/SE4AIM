@@ -148,10 +148,10 @@ The month's best Allied sniper gets a gold top hat, and the best invader a camou
 The short version:
 
 1. [Download the latest release](https://github.com/adiwrites-stack/SE4AIM/releases/latest), and copy `SE4AIM.exe` and the `missions` folder into the game's `bin` folder, next to `SniperElite4_DX12.exe`.
-2. Add it to Steam as a non-Steam game.
-3. Start the game from that entry.
+2. Start `SE4AIM.exe`. It starts Steam and the game for you.
+3. **Optional:** add `SE4AIM.exe` to Steam as a non-Steam game, so you can start it from your Steam library. This is recommended on Linux and for Big Picture mode.
 
-[INSTALL.md](INSTALL.md) has every step, including the non-Steam game setup, adding missions and removing the mod.
+[INSTALL.md](INSTALL.md) has every step, including the optional non-Steam game setup, adding missions and removing the mod.
 [TESTING.md](TESTING.md) has the testing checklist and how to share logs.
 [KNOWN_ISSUES.md](KNOWN_ISSUES.md) lists the problems we already know about.
 [CHANGELOG.md](CHANGELOG.md) says what each version contains.
