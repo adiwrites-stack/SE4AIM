@@ -47,7 +47,7 @@ Adding it to Steam lets you start the mod from your Steam library like any other
    - Check that **Start In** is the `bin` folder, in quotes. Steam fills this in for you; fix it if it's different.
    - Leave **Launch Options** empty.
 
-Steam may show the entry without artwork. You can set your own in the entry's properties.
+Steam may show the entry without artwork. [STEAM_ART.md](STEAM_ART.md) has a matching set of pictures and shows where each one goes.
 
 ## 4. Play
 
