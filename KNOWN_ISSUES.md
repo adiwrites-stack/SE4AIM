@@ -7,14 +7,14 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 
 ## The invader and the Germans
 
-- **An Axis trap that someone else sets off still hurts the invader** if they are close to it. The invader doesn't set the traps off.
+- **An Axis trap that someone else sets off still hurts the invader** if they are close to it. This is expected: call it an occupational hazard. The invader doesn't set the traps off.
 - **The invader can't walk through German soldiers.** They still block the way, for example in doorways and on stairs.
 - **Partisans are not handled yet.** In missions with partisans, they may react to the invader and start a fight.
-- **Some prompts still show for the invader,** such as the one to place a satchel charge. They do nothing.
+- **Some prompts may still show for the invader.** They do nothing.
 
 ## Between players
 
-- **Mission speech can be heard by the other side.** When a character comments on something, such as "Train tracks", the line can be heard between the invader and an Allied player.
+- **Some speech may still be heard by the other side.** When a character comments on something, such as "Train tracks", the line may be heard between the invader and an Allied player. This was fixed and hasn't been heard since, so please tell us if you hear it.
 - **There is no kill cam for a melee kill on another player.** Kill cams between players are for shots only.
 
 ## Missions
