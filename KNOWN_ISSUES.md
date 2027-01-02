@@ -40,7 +40,6 @@ Found something new? See [Sharing logs](TESTING.md#sharing-logs).
 
 Please tell us if you still see any of these:
 
-- The sun is a black circle in the day versions of Missions 4 and 7. Changed in 0.7.0, which also adds moon rays to the nights of Missions 3 and 6.
 - The game crashes during a session. Changed in 0.6.10, where several of the likely causes were made safer.
 - A player on your block list can stay in a game you host. The block list is new in 0.7.0, and the removal hasn't been seen in play yet.
 - The game crashes as it closes.
